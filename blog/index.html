@@ -1,0 +1,1312 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=2">
+<meta name="theme-color" content="#222">
+<meta name="generator" content="Hexo 7.2.0">
+  <link rel="apple-touch-icon" sizes="180x180" href="/blog/images/apple-touch-icon-next.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/blog/images/favicon-32x32-next.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/blog/images/favicon-16x16-next.png">
+  <link rel="mask-icon" href="/blog/images/logo.svg" color="#222">
+
+<link rel="stylesheet" href="/blog/css/main.css">
+
+
+<link rel="stylesheet" href="/blog/lib/font-awesome/css/all.min.css">
+
+<script id="hexo-configurations">
+    var NexT = window.NexT || {};
+    var CONFIG = {"hostname":"mjianqing.github.io","root":"/blog/","scheme":"Muse","version":"7.8.0","exturl":false,"sidebar":{"position":"left","display":"post","padding":18,"offset":12,"onmobile":false},"copycode":{"enable":true,"show_result":true,"style":"mac"},"back2top":{"enable":true,"sidebar":false,"scrollpercent":true},"bookmark":{"enable":false,"color":"#222","save":"auto"},"fancybox":false,"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"algolia":{"hits":{"per_page":10},"labels":{"input_placeholder":"Search for Posts","hits_empty":"We didn't find any results for the search: ${query}","hits_stats":"${hits} results found in ${time} ms"}},"localsearch":{"enable":false,"trigger":"auto","top_n_per_article":1,"unescape":false,"preload":false},"motion":{"enable":true,"async":false,"transition":{"post_block":"fadeIn","post_header":"slideDownIn","post_body":"slideDownIn","coll_header":"slideLeftIn","sidebar":"slideUpIn"}}};
+  </script>
+
+  <meta name="description" content="沉舟侧畔千帆过,轻舟已过万重山">
+<meta property="og:type" content="website">
+<meta property="og:title" content="见青知春">
+<meta property="og:url" content="https://mjianqing.github.io/blog/index.html">
+<meta property="og:site_name" content="见青知春">
+<meta property="og:description" content="沉舟侧畔千帆过,轻舟已过万重山">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:author" content="见青">
+<meta property="article:tag" content="iOS,Flutter,Android,跨端开发,移动开发,技术博客,见青">
+<meta name="twitter:card" content="summary">
+
+<link rel="canonical" href="https://mjianqing.github.io/blog/">
+
+
+<script id="page-configurations">
+  // https://hexo.io/docs/variables.html
+  CONFIG.page = {
+    sidebar: "",
+    isHome : true,
+    isPost : false,
+    lang   : 'zh-CN'
+  };
+</script>
+
+  <title>见青知春</title>
+  
+
+
+
+
+
+
+  <noscript>
+  <style>
+  .use-motion .brand,
+  .use-motion .menu-item,
+  .sidebar-inner,
+  .use-motion .post-block,
+  .use-motion .pagination,
+  .use-motion .comments,
+  .use-motion .post-header,
+  .use-motion .post-body,
+  .use-motion .collection-header { opacity: initial; }
+
+  .use-motion .site-title,
+  .use-motion .site-subtitle {
+    opacity: initial;
+    top: initial;
+  }
+
+  .use-motion .logo-line-before i { left: initial; }
+  .use-motion .logo-line-after i { right: initial; }
+  </style>
+</noscript>
+
+</head>
+
+<body itemscope itemtype="http://schema.org/WebPage">
+  <div class="container use-motion">
+    <div class="headband"></div>
+
+    <header class="header" itemscope itemtype="http://schema.org/WPHeader">
+      <div class="header-inner"><div class="site-brand-container">
+  <div class="site-nav-toggle">
+    <div class="toggle" aria-label="切换导航栏">
+      <span class="toggle-line toggle-line-first"></span>
+      <span class="toggle-line toggle-line-middle"></span>
+      <span class="toggle-line toggle-line-last"></span>
+    </div>
+  </div>
+
+  <div class="site-meta">
+
+    <a href="/blog/" class="brand" rel="start">
+      <span class="logo-line-before"><i></i></span>
+      <h1 class="site-title">见青知春</h1>
+      <span class="logo-line-after"><i></i></span>
+    </a>
+      <p class="site-subtitle" itemprop="description">春暖花开日,漫山遍野时</p>
+  </div>
+
+  <div class="site-nav-right">
+    <div class="toggle popup-trigger">
+    </div>
+  </div>
+</div>
+
+
+
+
+<nav class="site-nav">
+  <ul id="menu" class="main-menu menu">
+        <li class="menu-item menu-item-home">
+
+    <a href="/blog/" rel="section"><i class="fa fa-home fa-fw"></i>首页</a>
+
+  </li>
+        <li class="menu-item menu-item-archives">
+
+    <a href="/blog/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>归档</a>
+
+  </li>
+        <li class="menu-item menu-item-about">
+
+    <a href="/blog/about/" rel="section"><i class="fa fa-user fa-fw"></i>关于</a>
+
+  </li>
+        <li class="menu-item menu-item-categories">
+
+    <a href="/blog/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分类</a>
+
+  </li>
+        <li class="menu-item menu-item-tags">
+
+    <a href="/blog/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>标签</a>
+
+  </li>
+  </ul>
+</nav>
+
+
+
+
+</div>
+    </header>
+
+    
+  <div class="back-to-top">
+    <i class="fa fa-arrow-up"></i>
+    <span>0%</span>
+  </div>
+  <div class="reading-progress-bar"></div>
+
+
+    <main class="main">
+      <div class="main-inner">
+        <div class="content-wrap">
+          
+
+          <div class="content index posts-expand">
+            
+      
+  
+  
+  <article itemscope itemtype="http://schema.org/Article" class="post-block" lang="zh-CN">
+    <link itemprop="mainEntityOfPage" href="https://mjianqing.github.io/blog/2025/02/08/%E5%A6%82%E4%BD%95%E5%AE%9E%E7%8E%B0%E4%B8%80%E4%B8%AA%E9%80%9A%E7%94%A8%E7%9A%84Flutter%E7%99%BB%E5%BD%95%E9%A1%B5%E9%9D%A2/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="https://github.com/mjianqing.png">
+      <meta itemprop="name" content="见青">
+      <meta itemprop="description" content="沉舟侧畔千帆过,轻舟已过万重山">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="见青知春">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          
+            <a href="/blog/2025/02/08/%E5%A6%82%E4%BD%95%E5%AE%9E%E7%8E%B0%E4%B8%80%E4%B8%AA%E9%80%9A%E7%94%A8%E7%9A%84Flutter%E7%99%BB%E5%BD%95%E9%A1%B5%E9%9D%A2/" class="post-title-link" itemprop="url">如何实现一个通用的Flutter登录页面</a>
+        </h2>
+
+        <div class="post-meta">
+            <span class="post-meta-item">
+              <span class="post-meta-item-icon">
+                <i class="far fa-calendar"></i>
+              </span>
+              <span class="post-meta-item-text">发表于</span>
+
+              <time title="创建时间：2025-02-08 10:13:40" itemprop="dateCreated datePublished" datetime="2025-02-08T10:13:40+08:00">2025-02-08</time>
+            </span>
+            <span class="post-meta-item">
+              <span class="post-meta-item-icon">
+                <i class="far fa-folder"></i>
+              </span>
+              <span class="post-meta-item-text">分类于</span>
+                <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+                  <a href="/blog/categories/Flutter/" itemprop="url" rel="index"><span itemprop="name">Flutter</span></a>
+                </span>
+            </span>
+
+          
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+
+      
+          <h1 id="Flutter-登录页面的基础实现"><a href="#Flutter-登录页面的基础实现" class="headerlink" title="Flutter 登录页面的基础实现"></a>Flutter 登录页面的基础实现</h1><h2 id="页面"><a href="#页面" class="headerlink" title="页面"></a>页面</h2><h3 id="输入框"><a href="#输入框" class="headerlink" title="输入框"></a>输入框</h3><p>绘制基本的2个输入框,这两个输入框都限制了最大长度,置空了默认的字符计算元素,不然,字符计算元素显示出来,会把输入框撑高;TextField和iOS里面的UITextField命令很像,只不过主要都是通过’decoration’装饰来改变它的外观,,比如这里的hintText,border,contentPadding,counterText等,通过这些属性来改变输入框的样式;</p>
+<figure class="highlight dart"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment">// 创建两个输入框的控制器</span></span><br><span class="line"><span class="keyword">final</span> TextEditingController _phoneController = TextEditingController();</span><br><span class="line">  <span class="keyword">final</span> TextEditingController _codeController = TextEditingController();</span><br><span class="line"><span class="comment">// 绘制手机号输入框</span></span><br><span class="line">child: TextField(</span><br><span class="line">    controller: _phoneController,</span><br><span class="line">    maxLength: <span class="number">11</span>,</span><br><span class="line">    decoration: <span class="keyword">const</span> InputDecoration(</span><br><span class="line">    hintText: <span class="string">&#x27;输入手机号&#x27;</span>, </span><br><span class="line">    border: InputBorder.none, </span><br><span class="line">    contentPadding:</span><br><span class="line">    EdgeInsets.symmetric(vertical: <span class="number">12</span>, horizontal: <span class="number">20</span>), </span><br><span class="line">    counterText: <span class="string">&#x27;&#x27;</span>,</span><br><span class="line">    ),</span><br><span class="line"><span class="comment">// 绘制验证码输入框</span></span><br><span class="line">child: TextField(</span><br><span class="line">    controller: _codeController, </span><br><span class="line">    maxLength: <span class="number">6</span>, <span class="comment">// Limit to 6 characters</span></span><br><span class="line">    decoration: <span class="keyword">const</span> InputDecoration(</span><br><span class="line">    hintText: <span class="string">&#x27;输入验证码&#x27;</span>, </span><br><span class="line">    hintStyle: TextStyle(color: Colors.red),</span><br><span class="line">    border: InputBorder.none, <span class="comment">// 去掉默认边框</span></span><br><span class="line">    contentPadding: EdgeInsets.symmetric(</span><br><span class="line">        vertical: <span class="number">12</span>, horizontal: <span class="number">20</span>), </span><br><span class="line">    counterText: <span class="string">&#x27;&#x27;</span>, </span><br><span class="line">    ),</span><br></pre></td></tr></table></figure>
+<h3 id="按钮"><a href="#按钮" class="headerlink" title="按钮"></a>按钮</h3><p>发送验证码的按钮和登录按钮,我设计的比较简单,按钮的点击事件,通过onPressed属性来设置,这里的onPressed属性是一个函数,当按钮被点击时,会调用这个函数;</p>
+<figure class="highlight dart"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment">// 获取验证码</span></span><br><span class="line">ElevatedButton(</span><br><span class="line">    onPressed: () &#123;</span><br><span class="line">    _sendCode();</span><br><span class="line">    &#125;,</span><br><span class="line">    child: <span class="keyword">const</span> Text(<span class="string">&#x27;获取验证码&#x27;</span>),</span><br><span class="line">),</span><br><span class="line"></span><br><span class="line"><span class="comment">// 登录</span></span><br><span class="line">ElevatedButton(</span><br><span class="line">    onPressed: _login,</span><br><span class="line">    child: <span class="keyword">const</span> Text(<span class="string">&#x27;登录&#x27;</span>),</span><br><span class="line">),</span><br></pre></td></tr></table></figure>
+
+<h2 id="接口"><a href="#接口" class="headerlink" title="接口"></a>接口</h2><p>由于之前iOS的习惯,会把网络请求单独设计为一个类来管理所有的网络请求,很简单的设计会考虑到:请求的参数,请求的路径,请求的方法,请求的成功和失败的回调,这里我也简单的设计了一个类来管理所有的网络请求,同时我也设计了一个类来管理所有的接口和不同环境的baseUrl;</p>
+<h3 id="登录接口"><a href="#登录接口" class="headerlink" title="登录接口"></a>登录接口</h3><figure class="highlight dart"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">apiService.post(ApiEndpoints.login, &#123;</span><br><span class="line">    <span class="string">&#x27;phone&#x27;</span>: phoneNum,</span><br><span class="line">    <span class="string">&#x27;code&#x27;</span>: code,</span><br><span class="line">&#125;)</span><br><span class="line"></span><br></pre></td></tr></table></figure>
+<h3 id="获取验证码接口"><a href="#获取验证码接口" class="headerlink" title="获取验证码接口"></a>获取验证码接口</h3><figure class="highlight dart"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">apiService.post(ApiEndpoints.sendCode, &#123;</span><br><span class="line">    <span class="string">&#x27;phone&#x27;</span>: phoneNum,</span><br><span class="line">&#125;)</span><br></pre></td></tr></table></figure>
+
+<h2 id="细节"><a href="#细节" class="headerlink" title="细节"></a>细节</h2><h3 id="手机号输入效验"><a href="#手机号输入效验" class="headerlink" title="手机号输入效验"></a>手机号输入效验</h3><p>手机号输入效验,这里我设计的比较简单,就是严格限制手机号输入长度为11并且是数字不能是其他字符,并且会使用正则去效验手机号的格式,否则就让输入框的边框变红,验证码也限制了只输入数字,虽然控制了数字键盘,也要防止粘贴其他的文本进去;</p>
+<figure class="highlight dart"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br></pre></td><td class="code"><pre><span class="line">onChanged: (value) &#123;</span><br><span class="line">    <span class="built_in">String</span> filteredValue =</span><br><span class="line">        value.replaceAll(<span class="built_in">RegExp</span>(<span class="string">r&#x27;[^0-9]&#x27;</span>), <span class="string">&#x27;&#x27;</span>);</span><br><span class="line">    _phoneController.text = filteredValue;</span><br><span class="line">    _phoneController.selection = TextSelection.fromPosition(</span><br><span class="line">    TextPosition(offset: filteredValue.length),</span><br><span class="line">    );</span><br><span class="line"></span><br><span class="line">    <span class="keyword">if</span> (value.length == <span class="number">11</span>) &#123;</span><br><span class="line">    <span class="comment">// Validate the number</span></span><br><span class="line">    setState(() &#123;</span><br><span class="line">        _isPhoneNumberValid = isValidPhoneNumber(filteredValue);</span><br><span class="line">    &#125;);</span><br><span class="line">    &#125; <span class="keyword">else</span> &#123;</span><br><span class="line">    setState(() &#123;</span><br><span class="line">        _isPhoneNumberValid = <span class="keyword">true</span>; <span class="comment">// 如果长度不够，设置为有效</span></span><br><span class="line">    &#125;);</span><br><span class="line">    &#125;</span><br><span class="line">&#125;,</span><br><span class="line"></span><br><span class="line">onChanged: (value) &#123;</span><br><span class="line">    <span class="built_in">String</span> filteredValue =</span><br><span class="line">        value.replaceAll(<span class="built_in">RegExp</span>(<span class="string">r&#x27;[^0-9]&#x27;</span>), <span class="string">&#x27;&#x27;</span>);</span><br><span class="line">    _codeController.text = filteredValue;</span><br><span class="line">    _codeController.selection = TextSelection.fromPosition(</span><br><span class="line">        TextPosition(offset: filteredValue.length),</span><br><span class="line">    );</span><br><span class="line">    &#125;,</span><br></pre></td></tr></table></figure>
+<h3 id="格式不对UI视觉反馈"><a href="#格式不对UI视觉反馈" class="headerlink" title="格式不对UI视觉反馈"></a>格式不对UI视觉反馈</h3><p>如果合适不对我会利用setState来刷新UI使输入框边框变红;</p>
+<figure class="highlight dart"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment">// Validate the number</span></span><br><span class="line">setState(() &#123;</span><br><span class="line">    _isPhoneNumberValid = isValidPhoneNumber(filteredValue);</span><br><span class="line">&#125;);</span><br></pre></td></tr></table></figure>
+
+<h2 id="综上"><a href="#综上" class="headerlink" title="综上"></a>综上</h2><p>这样,我就通过App原生的经验,模仿原生的思路和细节也实现了一个Flutter的登录页面,希望这样的思路可以和大家一起快速提升自己的Flutter开发能力;</p>
+
+      
+    </div>
+
+    
+    
+    
+      <footer class="post-footer">
+        <div class="post-eof"></div>
+      </footer>
+  </article>
+  
+  
+  
+
+      
+  
+  
+  <article itemscope itemtype="http://schema.org/Article" class="post-block" lang="zh-CN">
+    <link itemprop="mainEntityOfPage" href="https://mjianqing.github.io/blog/2025/02/08/AI%E5%88%9D%E7%9C%8B/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="https://github.com/mjianqing.png">
+      <meta itemprop="name" content="见青">
+      <meta itemprop="description" content="沉舟侧畔千帆过,轻舟已过万重山">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="见青知春">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          
+            <a href="/blog/2025/02/08/AI%E5%88%9D%E7%9C%8B/" class="post-title-link" itemprop="url">AI初看</a>
+        </h2>
+
+        <div class="post-meta">
+            <span class="post-meta-item">
+              <span class="post-meta-item-icon">
+                <i class="far fa-calendar"></i>
+              </span>
+              <span class="post-meta-item-text">发表于</span>
+
+              <time title="创建时间：2025-02-08 10:03:46" itemprop="dateCreated datePublished" datetime="2025-02-08T10:03:46+08:00">2025-02-08</time>
+            </span>
+            <span class="post-meta-item">
+              <span class="post-meta-item-icon">
+                <i class="far fa-folder"></i>
+              </span>
+              <span class="post-meta-item-text">分类于</span>
+                <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+                  <a href="/blog/categories/AI/" itemprop="url" rel="index"><span itemprop="name">AI</span></a>
+                </span>
+            </span>
+
+          
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+
+      
+          <h1 id="AI初看：普通人眼中的人工智能革命"><a href="#AI初看：普通人眼中的人工智能革命" class="headerlink" title="AI初看：普通人眼中的人工智能革命"></a>AI初看：普通人眼中的人工智能革命</h1><p>2023年被很多人称为”AI元年”，ChatGPT的横空出世让普通人第一次真切地感受了人工智能的力量。作为一个普通的互联网从业者，我也想谈谈对AI的一些观察和思考。</p>
+<h2 id="AI给普通人带来的改变"><a href="#AI给普通人带来的改变" class="headerlink" title="AI给普通人带来的改变"></a>AI给普通人带来的改变</h2><h3 id="1-工作效率的提升"><a href="#1-工作效率的提升" class="headerlink" title="1. 工作效率的提升"></a>1. 工作效率的提升</h3><p>不可否认，AI正在改变很多人的工作方式。程序员用它来协助编码，文案工作者用它来润色文章，设计师用它来生成创意图片。它就像一个永不疲倦的助手，帮助我们处理各种重复性工作。</p>
+<h3 id="2-学习方式的革新"><a href="#2-学习方式的革新" class="headerlink" title="2. 学习方式的革新"></a>2. 学习方式的革新</h3><p>AI改变了传统的学习模式。比如学习一门编程语言时，我们可以随时向AI提问，获得即时的解答和示例。它不仅告诉你”是什么”，还能解释”为什么”，这让学习过程变得更加高效和有趣。</p>
+<h3 id="3-日常生活的点滴"><a href="#3-日常生活的点滴" class="headerlink" title="3. 日常生活的点滴"></a>3. 日常生活的点滴</h3><p>从智能手机的语音助手，到智能家居的自动化控制，AI已经悄然融入我们的日常生活。它帮我们规划路线、推荐商品、甚至预测天气，让生活变得更加便利。</p>
+<h2 id="普通人的困惑与担忧"><a href="#普通人的困惑与担忧" class="headerlink" title="普通人的困惑与担忧"></a>普通人的困惑与担忧</h2><h3 id="1-就业危机感"><a href="#1-就业危机感" class="headerlink" title="1. 就业危机感"></a>1. 就业危机感</h3><p>很多人担心AI会取代人类工作。确实，一些重复性的工作可能会被AI取代，但同时也会创造出新的工作岗位。关键是我们要学会与AI共存，利用它来提升自己的竞争力。</p>
+<h3 id="2-隐私安全问题"><a href="#2-隐私安全问题" class="headerlink" title="2. 隐私安全问题"></a>2. 隐私安全问题</h3><p>当我们使用AI服务时，往往需要提供大量个人信息。这些数据如何被使用？是否会泄露？这些都是普通用户关心的问题。</p>
+<h3 id="3-技术依赖"><a href="#3-技术依赖" class="headerlink" title="3. 技术依赖"></a>3. 技术依赖</h3><p>过度依赖AI可能会削弱人类的某些能力。比如过度依赖导航可能会降低我们的方向感，过度依赖拼写检查可能会影响我们的写作能力。</p>
+<h2 id="如何与AI相处"><a href="#如何与AI相处" class="headerlink" title="如何与AI相处"></a>如何与AI相处</h2><h3 id="1-保持理性认知"><a href="#1-保持理性认知" class="headerlink" title="1. 保持理性认知"></a>1. 保持理性认知</h3><p>AI既不是万能的，也不是洪水猛兽。它是一个工具，关键在于我们如何使用它。我们要客观地认识AI的能力边界，既不盲目崇拜，也不过分恐惧。</p>
+<h3 id="2-主动学习适应"><a href="#2-主动学习适应" class="headerlink" title="2. 主动学习适应"></a>2. 主动学习适应</h3><p>面对AI时代，最好的态度是主动拥抱变化。了解AI的基本原理，学会使用各种AI工具，让它们成为提升自己的助手而不是威胁。</p>
+<h3 id="3-发挥人类优势"><a href="#3-发挥人类优势" class="headerlink" title="3. 发挥人类优势"></a>3. 发挥人类优势</h3><p>AI擅长处理数据和逻辑，但在创造力、情感共鸣、价值判断等方面，人类仍具有无可替代的优势。我们应该专注于发展这些人类特有的能力。</p>
+<h2 id="结语"><a href="#结语" class="headerlink" title="结语"></a>结语</h2><p>AI技术的发展是一把双刃剑，关键在于我们如何驾驭它。作为普通人，与其担心被AI取代，不如思考如何利用AI提升自己。毕竟，技术的进步终究是为了服务人类，让生活变得更美好。</p>
+<p>在这个AI快速发展的时代，保持开放和学习的心态，或许是我们每个人最应该具备的素质。</p>
+
+      
+    </div>
+
+    
+    
+    
+      <footer class="post-footer">
+        <div class="post-eof"></div>
+      </footer>
+  </article>
+  
+  
+  
+
+      
+  
+  
+  <article itemscope itemtype="http://schema.org/Article" class="post-block" lang="zh-CN">
+    <link itemprop="mainEntityOfPage" href="https://mjianqing.github.io/blog/2025/01/23/%E7%AA%81%E7%A0%B4UniApp%E8%AE%BF%E9%97%AE%E5%BA%94%E7%94%A8%E6%B2%99%E7%9B%92%E6%96%87%E4%BB%B6%E7%9A%84%E9%99%90%E5%88%B6%E5%AE%9E%E8%B7%B5/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="https://github.com/mjianqing.png">
+      <meta itemprop="name" content="见青">
+      <meta itemprop="description" content="沉舟侧畔千帆过,轻舟已过万重山">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="见青知春">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          
+            <a href="/blog/2025/01/23/%E7%AA%81%E7%A0%B4UniApp%E8%AE%BF%E9%97%AE%E5%BA%94%E7%94%A8%E6%B2%99%E7%9B%92%E6%96%87%E4%BB%B6%E7%9A%84%E9%99%90%E5%88%B6%E5%AE%9E%E8%B7%B5/" class="post-title-link" itemprop="url">突破UniApp访问应用沙盒文件的限制实践</a>
+        </h2>
+
+        <div class="post-meta">
+            <span class="post-meta-item">
+              <span class="post-meta-item-icon">
+                <i class="far fa-calendar"></i>
+              </span>
+              <span class="post-meta-item-text">发表于</span>
+
+              <time title="创建时间：2025-01-23 10:00:00" itemprop="dateCreated datePublished" datetime="2025-01-23T10:00:00+08:00">2025-01-23</time>
+            </span>
+            <span class="post-meta-item">
+              <span class="post-meta-item-icon">
+                <i class="far fa-folder"></i>
+              </span>
+              <span class="post-meta-item-text">分类于</span>
+                <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+                  <a href="/blog/categories/uniapp/" itemprop="url" rel="index"><span itemprop="name">uniapp</span></a>
+                </span>
+            </span>
+
+          
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+
+      
+          <h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>UniApp作为一个跨平台开发框架，在提供快速开发能力的同时，也带来了一些固有的限制。其中，应用沙盒文件系统的访问限制就是开发者经常遇到的一个棘手问题。本文将详细介绍如何突破这些限制，实现更灵活的文件访问能力。</p>
+<h2 id="问题背景"><a href="#问题背景" class="headerlink" title="问题背景"></a>问题背景</h2><p>UniApp在开发App时虽然具有显著的开发效率优势，但同时也存在一些局限性：</p>
+<ol>
+<li>文件系统访问受限：只能访问UniApp指定的沙盒文件夹</li>
+<li>图片加载限制：无法直接通过image标签加载本地文件系统的图片</li>
+<li>进程隔离问题：WebView和原生App运行在不同进程，导致文件访问存在障碍</li>
+</ol>
+<h2 id="第一重突破：正确使用UniApp沙盒文件夹"><a href="#第一重突破：正确使用UniApp沙盒文件夹" class="headerlink" title="第一重突破：正确使用UniApp沙盒文件夹"></a>第一重突破：正确使用UniApp沙盒文件夹</h2><h3 id="问题分析"><a href="#问题分析" class="headerlink" title="问题分析"></a>问题分析</h3><p>在UniApp中，直接访问App沙盒任意位置的文件是受限的。这是因为UniApp基于安全考虑，只允许访问特定的文件目录。</p>
+<h3 id="解决方案"><a href="#解决方案" class="headerlink" title="解决方案"></a>解决方案</h3><ol>
+<li><p>使用UniApp提供的标准存储路径</p>
+<figure class="highlight javascript"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment">// 获取应用内部文件路径</span></span><br><span class="line"><span class="keyword">const</span> innerPath = plus.<span class="property">io</span>.<span class="title function_">convertLocalFileSystemURL</span>(<span class="string">&#x27;_www/&#x27;</span>);  </span><br><span class="line"><span class="comment">// 获取应用私有文档路径</span></span><br><span class="line"><span class="keyword">const</span> docPath = plus.<span class="property">io</span>.<span class="title function_">convertLocalFileSystemURL</span>(<span class="string">&#x27;_doc/&#x27;</span>);</span><br><span class="line"><span class="comment">// 获取应用私有下载路径</span></span><br><span class="line"><span class="keyword">const</span> downloadPath = plus.<span class="property">io</span>.<span class="title function_">convertLocalFileSystemURL</span>(<span class="string">&#x27;_downloads/&#x27;</span>);</span><br></pre></td></tr></table></figure>
+</li>
+<li><p>确保文件操作在允许的目录范围内</p>
+<figure class="highlight javascript"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">async</span> <span class="keyword">function</span> <span class="title function_">saveFile</span>(<span class="params">tempFilePath</span>) &#123;</span><br><span class="line">    <span class="keyword">try</span> &#123;</span><br><span class="line">        <span class="keyword">const</span> savedPath = <span class="keyword">await</span> uni.<span class="title function_">saveFile</span>(&#123;</span><br><span class="line">            <span class="attr">tempFilePath</span>: tempFilePath,</span><br><span class="line">            <span class="comment">// 确保保存在UniApp可访问的目录中</span></span><br><span class="line">        &#125;);</span><br><span class="line">        <span class="keyword">return</span> savedPath;</span><br><span class="line">    &#125; <span class="keyword">catch</span> (e) &#123;</span><br><span class="line">        <span class="variable language_">console</span>.<span class="title function_">error</span>(<span class="string">&#x27;文件保存失败：&#x27;</span>, e);</span><br><span class="line">        <span class="keyword">throw</span> e;</span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure></li>
+</ol>
+<h2 id="第二重突破：跨进程文件访问"><a href="#第二重突破：跨进程文件访问" class="headerlink" title="第二重突破：跨进程文件访问"></a>第二重突破：跨进程文件访问</h2><h3 id="问题分析-1"><a href="#问题分析-1" class="headerlink" title="问题分析"></a>问题分析</h3><p>即使文件正确保存在UniApp可访问的目录中，在使用image等标签加载本地文件时仍然会遇到问题。这是因为：</p>
+<ol>
+<li>WebView和App运行在不同的进程中</li>
+<li>WebView对file:&#x2F;&#x2F;协议的访问存在安全限制</li>
+<li>跨进程文件访问需要特殊处理</li>
+</ol>
+<h3 id="创新解决方案：本地HTTP服务"><a href="#创新解决方案：本地HTTP服务" class="headerlink" title="创新解决方案：本地HTTP服务"></a>创新解决方案：本地HTTP服务</h3><p>既然WebView天生支持HTTP协议，我们可以通过在App中启动本地HTTP服务器来解决这个问题：</p>
+<ol>
+<li><p>服务器配置</p>
+<figure class="highlight javascript"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment">// 在App启动时初始化本地HTTP服务</span></span><br><span class="line"><span class="keyword">const</span> localServer = &#123;</span><br><span class="line">    <span class="title function_">start</span>(<span class="params"></span>) &#123;</span><br><span class="line">        plus.<span class="property">navigator</span>.<span class="title function_">createLocalServer</span>(&#123;</span><br><span class="line">            <span class="attr">port</span>: <span class="number">8080</span>,</span><br><span class="line">            <span class="attr">documentRoot</span>: <span class="string">&#x27;_www/&#x27;</span>,  <span class="comment">// 文件根目录</span></span><br><span class="line">            <span class="attr">name</span>: <span class="string">&#x27;LocalFileServer&#x27;</span></span><br><span class="line">        &#125;, <span class="function">(<span class="params">server</span>) =&gt;</span> &#123;</span><br><span class="line">            <span class="variable language_">console</span>.<span class="title function_">log</span>(<span class="string">&#x27;本地服务器启动成功&#x27;</span>);</span><br><span class="line">        &#125;);</span><br><span class="line">    &#125;</span><br><span class="line">&#125;;</span><br></pre></td></tr></table></figure>
+</li>
+<li><p>文件访问转换</p>
+<figure class="highlight javascript"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">function</span> <span class="title function_">convertToLocalHttpUrl</span>(<span class="params">filePath</span>) &#123;</span><br><span class="line">    <span class="comment">// 将本地文件路径转换为http URL</span></span><br><span class="line">    <span class="keyword">return</span> <span class="string">`http://localhost:8080/<span class="subst">$&#123;filePath&#125;</span>`</span>;</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="comment">// 使用示例</span></span><br><span class="line"><span class="keyword">const</span> imageUrl = <span class="title function_">convertToLocalHttpUrl</span>(<span class="string">&#x27;images/test.jpg&#x27;</span>);</span><br></pre></td></tr></table></figure>
+</li>
+<li><p>在页面中使用</p>
+<figure class="highlight html"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br></pre></td><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">template</span>&gt;</span></span><br><span class="line">    <span class="tag">&lt;<span class="name">view</span>&gt;</span></span><br><span class="line">        <span class="tag">&lt;<span class="name">image</span> <span class="attr">:src</span>=<span class="string">&quot;imageUrl&quot;</span> <span class="attr">mode</span>=<span class="string">&quot;aspectFit&quot;</span>&gt;</span><span class="tag">&lt;/<span class="name">image</span>&gt;</span></span><br><span class="line">    <span class="tag">&lt;/<span class="name">view</span>&gt;</span></span><br><span class="line"><span class="tag">&lt;/<span class="name">template</span>&gt;</span></span><br><span class="line"></span><br><span class="line"><span class="tag">&lt;<span class="name">script</span>&gt;</span><span class="language-javascript"></span></span><br><span class="line"><span class="language-javascript"><span class="keyword">export</span> <span class="keyword">default</span> &#123;</span></span><br><span class="line"><span class="language-javascript">    <span class="title function_">data</span>(<span class="params"></span>) &#123;</span></span><br><span class="line"><span class="language-javascript">        <span class="keyword">return</span> &#123;</span></span><br><span class="line"><span class="language-javascript">            <span class="attr">imageUrl</span>: <span class="string">&#x27;&#x27;</span></span></span><br><span class="line"><span class="language-javascript">        &#125;</span></span><br><span class="line"><span class="language-javascript">    &#125;,</span></span><br><span class="line"><span class="language-javascript">    <span class="title function_">onLoad</span>(<span class="params"></span>) &#123;</span></span><br><span class="line"><span class="language-javascript">        <span class="comment">// 获取文件的HTTP访问地址</span></span></span><br><span class="line"><span class="language-javascript">        <span class="variable language_">this</span>.<span class="property">imageUrl</span> = <span class="title function_">convertToLocalHttpUrl</span>(<span class="string">&#x27;test.jpg&#x27;</span>);</span></span><br><span class="line"><span class="language-javascript">    &#125;</span></span><br><span class="line"><span class="language-javascript">&#125;</span></span><br><span class="line"><span class="language-javascript"></span><span class="tag">&lt;/<span class="name">script</span>&gt;</span></span><br></pre></td></tr></table></figure></li>
+</ol>
+<h2 id="最佳实践建议"><a href="#最佳实践建议" class="headerlink" title="最佳实践建议"></a>最佳实践建议</h2><ol>
+<li><p>文件存储规范</p>
+<ul>
+<li>统一使用UniApp提供的标准存储路径</li>
+<li>建立清晰的文件目录结构</li>
+<li>及时清理临时文件</li>
+</ul>
+</li>
+<li><p>本地服务器管理</p>
+<ul>
+<li>在App启动时初始化服务器</li>
+<li>合理设置端口号避免冲突</li>
+<li>注意资源释放和错误处理</li>
+</ul>
+</li>
+<li><p>安全性考虑</p>
+<ul>
+<li>限制本地服务器只能访问特定目录</li>
+<li>添加必要的访问控制</li>
+<li>注意文件权限管理</li>
+</ul>
+</li>
+</ol>
+<h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>通过以上两重突破，我们成功解决了UniApp在文件访问方面的限制：</p>
+<ol>
+<li>正确使用UniApp沙盒文件系统，确保文件存储在可访问位置</li>
+<li>通过本地HTTP服务器，巧妙解决了WebView跨进程访问文件的问题</li>
+</ol>
+<p>这些解决方案不仅提高了应用的灵活性，也为UniApp开发提供了更多可能性。在实际应用中，开发者需要根据具体场景选择合适的方案，同时注意安全性和性能的平衡。</p>
+
+      
+    </div>
+
+    
+    
+    
+      <footer class="post-footer">
+        <div class="post-eof"></div>
+      </footer>
+  </article>
+  
+  
+  
+
+      
+  
+  
+  <article itemscope itemtype="http://schema.org/Article" class="post-block" lang="zh-CN">
+    <link itemprop="mainEntityOfPage" href="https://mjianqing.github.io/blog/2025/01/22/iOS%E9%9C%87%E5%8A%A8%E5%8F%8D%E9%A6%88%E6%8C%87%E5%8D%97/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="https://github.com/mjianqing.png">
+      <meta itemprop="name" content="见青">
+      <meta itemprop="description" content="沉舟侧畔千帆过,轻舟已过万重山">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="见青知春">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          
+            <a href="/blog/2025/01/22/iOS%E9%9C%87%E5%8A%A8%E5%8F%8D%E9%A6%88%E6%8C%87%E5%8D%97/" class="post-title-link" itemprop="url">iOS震动反馈指南：实现方法与系统设置影响分析</a>
+        </h2>
+
+        <div class="post-meta">
+            <span class="post-meta-item">
+              <span class="post-meta-item-icon">
+                <i class="far fa-calendar"></i>
+              </span>
+              <span class="post-meta-item-text">发表于</span>
+
+              <time title="创建时间：2025-01-22 11:00:00" itemprop="dateCreated datePublished" datetime="2025-01-22T11:00:00+08:00">2025-01-22</time>
+            </span>
+            <span class="post-meta-item">
+              <span class="post-meta-item-icon">
+                <i class="far fa-folder"></i>
+              </span>
+              <span class="post-meta-item-text">分类于</span>
+                <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+                  <a href="/blog/categories/iOS/" itemprop="url" rel="index"><span itemprop="name">iOS</span></a>
+                </span>
+            </span>
+
+          
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+
+      
+          <h1 id="iOS震动反馈指南：实现方法与系统设置影响分析"><a href="#iOS震动反馈指南：实现方法与系统设置影响分析" class="headerlink" title="iOS震动反馈指南：实现方法与系统设置影响分析"></a>iOS震动反馈指南：实现方法与系统设置影响分析</h1><p>在iOS开发中，为用户提供触觉反馈是提升用户体验的重要方式。本文将详细介绍iOS系统提供的各种震动方法，以及如何处理震动功能受系统设置影响的问题。</p>
+<h2 id="震动方法概览"><a href="#震动方法概览" class="headerlink" title="震动方法概览"></a>震动方法概览</h2><h3 id="1-UIImpactFeedbackGenerator"><a href="#1-UIImpactFeedbackGenerator" class="headerlink" title="1. UIImpactFeedbackGenerator"></a>1. UIImpactFeedbackGenerator</h3><p>这是iOS 10之后推荐使用的触觉反馈方式，提供了多种震动强度选项：</p>
+<figure class="highlight swift"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment">// 创建不同强度的触觉反馈生成器</span></span><br><span class="line"><span class="keyword">let</span> lightImpact <span class="operator">=</span> <span class="type">UIImpactFeedbackGenerator</span>(style: .light)</span><br><span class="line"><span class="keyword">let</span> mediumImpact <span class="operator">=</span> <span class="type">UIImpactFeedbackGenerator</span>(style: .medium)</span><br><span class="line"><span class="keyword">let</span> heavyImpact <span class="operator">=</span> <span class="type">UIImpactFeedbackGenerator</span>(style: .heavy)</span><br><span class="line"></span><br><span class="line"><span class="comment">// 准备触觉引擎</span></span><br><span class="line">lightImpact.prepare()</span><br><span class="line"></span><br><span class="line"><span class="comment">// 触发震动</span></span><br><span class="line">lightImpact.impactOccurred()</span><br></pre></td></tr></table></figure>
+
+<h3 id="2-UINotificationFeedbackGenerator"><a href="#2-UINotificationFeedbackGenerator" class="headerlink" title="2. UINotificationFeedbackGenerator"></a>2. UINotificationFeedbackGenerator</h3><p>用于系统通知的触觉反馈：</p>
+<figure class="highlight swift"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">let</span> notificationGenerator <span class="operator">=</span> <span class="type">UINotificationFeedbackGenerator</span>()</span><br><span class="line"></span><br><span class="line"><span class="comment">// 成功反馈</span></span><br><span class="line">notificationGenerator.notificationOccurred(.success)</span><br><span class="line"></span><br><span class="line"><span class="comment">// 警告反馈</span></span><br><span class="line">notificationGenerator.notificationOccurred(.warning)</span><br><span class="line"></span><br><span class="line"><span class="comment">// 错误反馈</span></span><br><span class="line">notificationGenerator.notificationOccurred(.error)</span><br></pre></td></tr></table></figure>
+
+<h3 id="3-AudioServicesPlaySystemSound"><a href="#3-AudioServicesPlaySystemSound" class="headerlink" title="3. AudioServicesPlaySystemSound"></a>3. AudioServicesPlaySystemSound</h3><p>较老的震动方法，但仍然可用：</p>
+<figure class="highlight swift"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">import</span> AudioToolbox</span><br><span class="line"></span><br><span class="line"><span class="comment">// 普通震动</span></span><br><span class="line"><span class="type">AudioServicesPlaySystemSound</span>(kSystemSoundID_Vibrate)</span><br><span class="line"></span><br><span class="line"><span class="comment">// 系统声音配合震动</span></span><br><span class="line"><span class="type">AudioServicesPlayAlertSound</span>(kSystemSoundID_Vibrate)</span><br></pre></td></tr></table></figure>
+
+<h2 id="系统设置对震动的影响"><a href="#系统设置对震动的影响" class="headerlink" title="系统设置对震动的影响"></a>系统设置对震动的影响</h2><p>震动功能可能会受到以下系统设置的影响：</p>
+<h3 id="1-声音与触觉设置"><a href="#1-声音与触觉设置" class="headerlink" title="1. 声音与触觉设置"></a>1. 声音与触觉设置</h3><p>路径：设置 &gt; 声音与触觉</p>
+<ul>
+<li>系统触觉反馈开关会影响 UIFeedbackGenerator 类型的震动</li>
+<li>响铃模式（静音开关）会影响 AudioServices 相关的震动</li>
+</ul>
+<h3 id="2-辅助功能设置"><a href="#2-辅助功能设置" class="headerlink" title="2. 辅助功能设置"></a>2. 辅助功能设置</h3><p>路径：设置 &gt; 辅助功能 &gt; 触觉反馈</p>
+<p>可以通过代码检查系统设置状态：</p>
+<figure class="highlight swift"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">class</span> <span class="title class_">HapticManager</span> &#123;</span><br><span class="line">    <span class="keyword">static</span> <span class="keyword">let</span> shared <span class="operator">=</span> <span class="type">HapticManager</span>()</span><br><span class="line">    </span><br><span class="line">    <span class="keyword">func</span> <span class="title function_">checkHapticAvailability</span>() -&gt; <span class="type">Bool</span> &#123;</span><br><span class="line">        <span class="comment">// 检查设备是否支持触觉反馈</span></span><br><span class="line">        <span class="keyword">let</span> deviceSupportsHaptics <span class="operator">=</span> <span class="type">CHHapticEngine</span>.capabilitiesForHardware().supportsHaptics</span><br><span class="line">        </span><br><span class="line">        <span class="comment">// iOS 13及以上可以检查系统设置</span></span><br><span class="line">        <span class="keyword">if</span> <span class="keyword">#available</span>(<span class="keyword">iOS</span> <span class="number">13.0</span>, <span class="operator">*</span>) &#123;</span><br><span class="line">            <span class="keyword">return</span> deviceSupportsHaptics <span class="operator">&amp;&amp;</span> <span class="operator">!</span><span class="type">UIAccessibility</span>.isReduceMotionEnabled</span><br><span class="line">        &#125;</span><br><span class="line">        </span><br><span class="line">        <span class="keyword">return</span> deviceSupportsHaptics</span><br><span class="line">    &#125;</span><br><span class="line">    </span><br><span class="line">    <span class="keyword">func</span> <span class="title function_">triggerHapticWithCheck</span>() &#123;</span><br><span class="line">        <span class="keyword">guard</span> checkHapticAvailability() <span class="keyword">else</span> &#123;</span><br><span class="line">            <span class="built_in">print</span>(<span class="string">&quot;设备不支持触觉反馈或已被系统设置禁用&quot;</span>)</span><br><span class="line">            <span class="keyword">return</span></span><br><span class="line">        &#125;</span><br><span class="line">        </span><br><span class="line">        <span class="keyword">let</span> impact <span class="operator">=</span> <span class="type">UIImpactFeedbackGenerator</span>(style: .medium)</span><br><span class="line">        impact.impactOccurred()</span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<h2 id="最佳实践建议"><a href="#最佳实践建议" class="headerlink" title="最佳实践建议"></a>最佳实践建议</h2><ol>
+<li><p><strong>优先使用 UIFeedbackGenerator</strong></p>
+<ul>
+<li>提供更细腻的触觉反馈</li>
+<li>支持不同强度和类型的震动</li>
+<li>更好的电池效率</li>
+</ul>
+</li>
+<li><p><strong>合理使用 prepare() 方法</strong></p>
+<ul>
+<li>在可能触发震动前调用 prepare()</li>
+<li>prepare() 的效果会在几秒后失效<figure class="highlight swift"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">let</span> impact <span class="operator">=</span> <span class="type">UIImpactFeedbackGenerator</span>(style: .medium)</span><br><span class="line"><span class="comment">// 在可能触发震动前调用</span></span><br><span class="line">impact.prepare()</span><br><span class="line"></span><br><span class="line"><span class="comment">// 在合适的时机触发震动</span></span><br><span class="line"><span class="type">DispatchQueue</span>.main.asyncAfter(deadline: .now() <span class="operator">+</span> <span class="number">0.1</span>) &#123;</span><br><span class="line">    impact.impactOccurred()</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure></li>
+</ul>
+</li>
+<li><p><strong>注意性能影响</strong></p>
+<ul>
+<li>避免频繁创建 Generator 实例</li>
+<li>可以将常用的 Generator 缓存为属性</li>
+</ul>
+</li>
+<li><p><strong>适配系统设置</strong></p>
+<ul>
+<li>检查系统触觉反馈设置</li>
+<li>提供替代反馈方式（如视觉反馈）</li>
+<li>尊重用户的系统设置选择</li>
+</ul>
+</li>
+</ol>
+<h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>在iOS应用中实现震动反馈时，需要注意以下几点：</p>
+<ol>
+<li>根据需求选择合适的震动API</li>
+<li>注意检查和适配系统设置的影响</li>
+<li>遵循最佳实践以提供最好的用户体验</li>
+<li>为不支持或禁用震动的情况提供降级方案</li>
+</ol>
+<p>通过合理使用震动反馈，可以显著提升应用的交互体验，让用户操作更加自然和直观。但同时也要注意不要过度使用震动，以免影响用户体验。</p>
+
+      
+    </div>
+
+    
+    
+    
+      <footer class="post-footer">
+        <div class="post-eof"></div>
+      </footer>
+  </article>
+  
+  
+  
+
+      
+  
+  
+  <article itemscope itemtype="http://schema.org/Article" class="post-block" lang="zh-CN">
+    <link itemprop="mainEntityOfPage" href="https://mjianqing.github.io/blog/2025/01/22/Flutter%E9%9D%A2%E8%AF%95%E9%A2%98%E6%80%BB%E7%BB%93/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="https://github.com/mjianqing.png">
+      <meta itemprop="name" content="见青">
+      <meta itemprop="description" content="沉舟侧畔千帆过,轻舟已过万重山">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="见青知春">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          
+            <a href="/blog/2025/01/22/Flutter%E9%9D%A2%E8%AF%95%E9%A2%98%E6%80%BB%E7%BB%93/" class="post-title-link" itemprop="url">Flutter面试题总结</a>
+        </h2>
+
+        <div class="post-meta">
+            <span class="post-meta-item">
+              <span class="post-meta-item-icon">
+                <i class="far fa-calendar"></i>
+              </span>
+              <span class="post-meta-item-text">发表于</span>
+
+              <time title="创建时间：2025-01-22 10:00:00" itemprop="dateCreated datePublished" datetime="2025-01-22T10:00:00+08:00">2025-01-22</time>
+            </span>
+            <span class="post-meta-item">
+              <span class="post-meta-item-icon">
+                <i class="far fa-folder"></i>
+              </span>
+              <span class="post-meta-item-text">分类于</span>
+                <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+                  <a href="/blog/categories/Flutter/" itemprop="url" rel="index"><span itemprop="name">Flutter</span></a>
+                </span>
+            </span>
+
+          
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+
+      
+          <h1 id="Flutter面试题总结"><a href="#Flutter面试题总结" class="headerlink" title="Flutter面试题总结"></a>Flutter面试题总结</h1><p>本文整理了Flutter开发中常见的面试题，包括Dart语法基础和Flutter特性两大部分，希望能帮助大家更好地准备Flutter相关的技术面试。</p>
+<h2 id="Dart-语法基础"><a href="#Dart-语法基础" class="headerlink" title="Dart 语法基础"></a>Dart 语法基础</h2><h3 id="1-Dart-的主要特性有哪些？"><a href="#1-Dart-的主要特性有哪些？" class="headerlink" title="1. Dart 的主要特性有哪些？"></a>1. Dart 的主要特性有哪些？</h3><ul>
+<li><strong>面向对象</strong>：Dart是一种纯面向对象的语言，所有的东西都是对象，包括数字、函数等</li>
+<li><strong>强类型</strong>：虽然Dart支持类型推断，但本质上是强类型语言</li>
+<li><strong>JIT和AOT</strong>：支持即时编译（JIT）和预先编译（AOT）</li>
+<li><strong>单线程</strong>：采用单线程模型，但支持异步编程</li>
+<li><strong>垃圾回收</strong>：自动内存管理</li>
+<li><strong>空安全</strong>：从Dart 2.12版本开始支持空安全特性</li>
+</ul>
+<h3 id="2-Dart-是单线程模型，运行的流程是怎样的？"><a href="#2-Dart-是单线程模型，运行的流程是怎样的？" class="headerlink" title="2. Dart 是单线程模型，运行的流程是怎样的？"></a>2. Dart 是单线程模型，运行的流程是怎样的？</h3><p>Dart采用单线程模型，使用Event Loop和消息队列来处理并发：</p>
+<ol>
+<li><strong>Main函数</strong>：程序从main函数开始执行</li>
+<li><strong>Event Loop</strong>：<ul>
+<li>MicroTask队列：优先级高，用于处理一些需要立即执行的任务</li>
+<li>Event队列：优先级低，处理I&#x2F;O、Timer等事件</li>
+</ul>
+</li>
+<li><strong>执行顺序</strong>：<ul>
+<li>同步代码立即执行</li>
+<li>MicroTask队列中的任务优先执行</li>
+<li>Event队列中的任务后执行</li>
+</ul>
+</li>
+</ol>
+<h3 id="3-Dart-中的-final-和-const-有什么区别？"><a href="#3-Dart-中的-final-和-const-有什么区别？" class="headerlink" title="3. Dart 中的 final 和 const 有什么区别？"></a>3. Dart 中的 final 和 const 有什么区别？</h3><ul>
+<li><strong>final</strong>：<ul>
+<li>运行时常量</li>
+<li>只能被赋值一次</li>
+<li>可以在运行时计算值</li>
+</ul>
+</li>
+</ul>
+<figure class="highlight dart"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">final</span> time = <span class="built_in">DateTime</span>.now(); <span class="comment">// 正确，运行时计算</span></span><br><span class="line"><span class="keyword">final</span> <span class="built_in">List</span>&lt;<span class="built_in">int</span>&gt; list = [<span class="number">1</span>, <span class="number">2</span>, <span class="number">3</span>];</span><br><span class="line">list.add(<span class="number">4</span>); <span class="comment">// 可以修改list的内容</span></span><br></pre></td></tr></table></figure>
+
+<ul>
+<li><strong>const</strong>：<ul>
+<li>编译时常量</li>
+<li>必须在编译时就能确定值</li>
+<li>不可变</li>
+</ul>
+</li>
+</ul>
+<figure class="highlight dart"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">const</span> pi = <span class="number">3.14159</span>; <span class="comment">// 正确</span></span><br><span class="line"><span class="keyword">const</span> time = <span class="built_in">DateTime</span>.now(); <span class="comment">// 错误，需要运行时计算</span></span><br><span class="line"><span class="keyword">const</span> <span class="built_in">List</span>&lt;<span class="built_in">int</span>&gt; list = [<span class="number">1</span>, <span class="number">2</span>, <span class="number">3</span>];</span><br><span class="line"><span class="comment">// list.add(4); // 错误，不能修改const列表</span></span><br></pre></td></tr></table></figure>
+
+<h3 id="4-Dart-中的异步编程是如何实现的？"><a href="#4-Dart-中的异步编程是如何实现的？" class="headerlink" title="4. Dart 中的异步编程是如何实现的？"></a>4. Dart 中的异步编程是如何实现的？</h3><p>Dart通过Future、Stream和async&#x2F;await关键字实现异步编程：</p>
+<figure class="highlight dart"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br></pre></td><td class="code"><pre><span class="line">Future&lt;<span class="built_in">String</span>&gt; fetchData() <span class="keyword">async</span> &#123;</span><br><span class="line">  <span class="comment">// 模拟网络请求</span></span><br><span class="line">  <span class="keyword">await</span> Future.delayed(<span class="built_in">Duration</span>(seconds: <span class="number">2</span>));</span><br><span class="line">  <span class="keyword">return</span> <span class="string">&quot;Data fetched&quot;</span>;</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="keyword">void</span> main() <span class="keyword">async</span> &#123;</span><br><span class="line">  <span class="built_in">print</span>(<span class="string">&quot;开始获取数据&quot;</span>);</span><br><span class="line">  <span class="built_in">String</span> result = <span class="keyword">await</span> fetchData();</span><br><span class="line">  <span class="built_in">print</span>(result);</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<h3 id="5-Dart-中的-Future-和-Stream-有什么区别？"><a href="#5-Dart-中的-Future-和-Stream-有什么区别？" class="headerlink" title="5. Dart 中的 Future 和 Stream 有什么区别？"></a>5. Dart 中的 Future 和 Stream 有什么区别？</h3><ul>
+<li><strong>Future</strong>：<ul>
+<li>表示一个单一的异步操作</li>
+<li>只能返回一个值</li>
+<li>类似于Promise</li>
+</ul>
+</li>
+</ul>
+<figure class="highlight dart"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">Future&lt;<span class="built_in">int</span>&gt; fetchNumber() <span class="keyword">async</span> &#123;</span><br><span class="line">  <span class="keyword">await</span> Future.delayed(<span class="built_in">Duration</span>(seconds: <span class="number">1</span>));</span><br><span class="line">  <span class="keyword">return</span> <span class="number">42</span>;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<ul>
+<li><strong>Stream</strong>：<ul>
+<li>表示一系列异步事件</li>
+<li>可以持续产生多个值</li>
+<li>类似于Observable</li>
+</ul>
+</li>
+</ul>
+<figure class="highlight dart"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line">Stream&lt;<span class="built_in">int</span>&gt; countStream() <span class="keyword">async</span>* &#123;</span><br><span class="line">  <span class="keyword">for</span> (<span class="built_in">int</span> i = <span class="number">1</span>; i &lt;= <span class="number">5</span>; i++) &#123;</span><br><span class="line">    <span class="keyword">await</span> Future.delayed(<span class="built_in">Duration</span>(seconds: <span class="number">1</span>));</span><br><span class="line">    <span class="keyword">yield</span> i;</span><br><span class="line">  &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<h3 id="6-Dart-中的-async-和-await-关键字如何使用？"><a href="#6-Dart-中的-async-和-await-关键字如何使用？" class="headerlink" title="6. Dart 中的 async 和 await 关键字如何使用？"></a>6. Dart 中的 async 和 await 关键字如何使用？</h3><ul>
+<li><strong>async</strong>：标记一个函数是异步的</li>
+<li><strong>await</strong>：等待一个Future完成</li>
+</ul>
+<figure class="highlight dart"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line">Future&lt;<span class="keyword">void</span>&gt; loadData() <span class="keyword">async</span> &#123;</span><br><span class="line">  <span class="keyword">try</span> &#123;</span><br><span class="line">    <span class="built_in">String</span> data = <span class="keyword">await</span> fetchFromNetwork();</span><br><span class="line">    <span class="keyword">await</span> saveToDatabase(data);</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;数据处理完成&quot;</span>);</span><br><span class="line">  &#125; <span class="keyword">catch</span> (e) &#123;</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;发生错误：<span class="subst">$e</span>&quot;</span>);</span><br><span class="line">  &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<h3 id="7-Dart-中的异常处理机制是怎样的？"><a href="#7-Dart-中的异常处理机制是怎样的？" class="headerlink" title="7. Dart 中的异常处理机制是怎样的？"></a>7. Dart 中的异常处理机制是怎样的？</h3><p>Dart使用try-catch-finally进行异常处理：</p>
+<figure class="highlight dart"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">void</span> handleException() &#123;</span><br><span class="line">  <span class="keyword">try</span> &#123;</span><br><span class="line">    <span class="comment">// 可能抛出异常的代码</span></span><br><span class="line">    <span class="keyword">throw</span> Exception(<span class="string">&quot;发生错误&quot;</span>);</span><br><span class="line">  &#125; <span class="keyword">on</span> FormatException <span class="keyword">catch</span> (e) &#123;</span><br><span class="line">    <span class="comment">// 处理特定类型的异常</span></span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;格式错误：<span class="subst">$e</span>&quot;</span>);</span><br><span class="line">  &#125; <span class="keyword">catch</span> (e) &#123;</span><br><span class="line">    <span class="comment">// 处理其他类型的异常</span></span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;其他错误：<span class="subst">$e</span>&quot;</span>);</span><br><span class="line">  &#125; <span class="keyword">finally</span> &#123;</span><br><span class="line">    <span class="comment">// 无论是否发生异常都会执行</span></span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;清理资源&quot;</span>);</span><br><span class="line">  &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<h3 id="8-Dart-中的-Isolates-是什么？它们如何工作？"><a href="#8-Dart-中的-Isolates-是什么？它们如何工作？" class="headerlink" title="8. Dart 中的 Isolates 是什么？它们如何工作？"></a>8. Dart 中的 Isolates 是什么？它们如何工作？</h3><p>Isolates是Dart中实现并发的方式：</p>
+<ul>
+<li>每个Isolate有自己的内存堆和事件循环</li>
+<li>Isolates之间通过消息传递通信</li>
+<li>不共享内存，避免了多线程的复杂性</li>
+</ul>
+<figure class="highlight dart"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">import</span> <span class="string">&#x27;dart:isolate&#x27;</span>;</span><br><span class="line"></span><br><span class="line"><span class="keyword">void</span> isolateFunction(SendPort sendPort) &#123;</span><br><span class="line">  sendPort.send(<span class="string">&quot;Hello from isolate&quot;</span>);</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line">Future&lt;<span class="keyword">void</span>&gt; main() <span class="keyword">async</span> &#123;</span><br><span class="line">  <span class="keyword">final</span> receivePort = ReceivePort();</span><br><span class="line">  <span class="keyword">await</span> Isolate.spawn(isolateFunction, receivePort.sendPort);</span><br><span class="line">  <span class="keyword">final</span> message = <span class="keyword">await</span> receivePort.first;</span><br><span class="line">  <span class="built_in">print</span>(message);</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<h3 id="9-Dart-中的空安全（null-safety）特性是什么？如何使用？"><a href="#9-Dart-中的空安全（null-safety）特性是什么？如何使用？" class="headerlink" title="9. Dart 中的空安全（null safety）特性是什么？如何使用？"></a>9. Dart 中的空安全（null safety）特性是什么？如何使用？</h3><p>空安全特性帮助开发者在编译时就发现潜在的空引用错误：</p>
+<figure class="highlight dart"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment">// 可空类型</span></span><br><span class="line"><span class="built_in">String?</span> nullableString = <span class="keyword">null</span>;</span><br><span class="line"></span><br><span class="line"><span class="comment">// 非空类型</span></span><br><span class="line"><span class="built_in">String</span> nonNullableString = <span class="string">&quot;Hello&quot;</span>;</span><br><span class="line"></span><br><span class="line"><span class="comment">// 延迟初始化</span></span><br><span class="line"><span class="keyword">late</span> <span class="built_in">String</span> lateString;</span><br><span class="line"></span><br><span class="line"><span class="comment">// 空值检查和处理</span></span><br><span class="line"><span class="keyword">void</span> handleNull() &#123;</span><br><span class="line">  <span class="built_in">String?</span> nullable = <span class="keyword">null</span>;</span><br><span class="line">  <span class="built_in">print</span>(nullable?.length); <span class="comment">// 安全调用</span></span><br><span class="line">  <span class="built_in">print</span>(nullable ?? <span class="string">&quot;默认值&quot;</span>); <span class="comment">// 空合并运算符</span></span><br><span class="line">  </span><br><span class="line">  <span class="comment">// 非空断言</span></span><br><span class="line">  <span class="built_in">String</span> nonNull = nullable!; <span class="comment">// 如果nullable为null会抛出异常</span></span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<h3 id="10-Dart-中的泛型（Generics）如何使用？"><a href="#10-Dart-中的泛型（Generics）如何使用？" class="headerlink" title="10. Dart 中的泛型（Generics）如何使用？"></a>10. Dart 中的泛型（Generics）如何使用？</h3><p>泛型提供了类型安全和代码重用：</p>
+<figure class="highlight dart"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment">// 泛型类</span></span><br><span class="line"><span class="class"><span class="keyword">class</span> <span class="title">Stack</span>&lt;<span class="title">T</span>&gt; </span>&#123;</span><br><span class="line">  <span class="keyword">final</span> <span class="built_in">List</span>&lt;T&gt; _items = [];</span><br><span class="line">  </span><br><span class="line">  <span class="keyword">void</span> push(T item) =&gt; _items.add(item);</span><br><span class="line">  T pop() =&gt; _items.removeLast();</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="comment">// 泛型函数</span></span><br><span class="line">T first&lt;T&gt;(<span class="built_in">List</span>&lt;T&gt; list) &#123;</span><br><span class="line">  <span class="keyword">return</span> list.first;</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="comment">// 使用示例</span></span><br><span class="line"><span class="keyword">void</span> useGenerics() &#123;</span><br><span class="line">  <span class="keyword">var</span> numberStack = Stack&lt;<span class="built_in">int</span>&gt;();</span><br><span class="line">  numberStack.push(<span class="number">1</span>);</span><br><span class="line">  </span><br><span class="line">  <span class="keyword">var</span> stringStack = Stack&lt;<span class="built_in">String</span>&gt;();</span><br><span class="line">  stringStack.push(<span class="string">&quot;Hello&quot;</span>);</span><br><span class="line">  </span><br><span class="line">  <span class="built_in">List</span>&lt;<span class="built_in">int</span>&gt; numbers = [<span class="number">1</span>, <span class="number">2</span>, <span class="number">3</span>];</span><br><span class="line">  <span class="built_in">print</span>(first(numbers)); <span class="comment">// 1</span></span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<h2 id="Flutter-特性"><a href="#Flutter-特性" class="headerlink" title="Flutter 特性"></a>Flutter 特性</h2><h3 id="1-Flutter-的主要特性有哪些？"><a href="#1-Flutter-的主要特性有哪些？" class="headerlink" title="1. Flutter 的主要特性有哪些？"></a>1. Flutter 的主要特性有哪些？</h3><ul>
+<li><strong>跨平台</strong>：一套代码运行在多个平台</li>
+<li><strong>高性能</strong>：直接编译成原生代码</li>
+<li><strong>热重载</strong>：快速开发和调试</li>
+<li><strong>自绘引擎</strong>：不依赖原生UI组件</li>
+<li><strong>丰富的组件库</strong>：Material和Cupertino风格</li>
+</ul>
+<h3 id="2-Flutter-的渲染机制是怎样的？"><a href="#2-Flutter-的渲染机制是怎样的？" class="headerlink" title="2. Flutter 的渲染机制是怎样的？"></a>2. Flutter 的渲染机制是怎样的？</h3><p>Flutter使用自己的渲染引擎Skia：</p>
+<ol>
+<li><p><strong>渲染流程</strong>：</p>
+<ul>
+<li>Widget树（配置）</li>
+<li>Element树（结构）</li>
+<li>RenderObject树（布局和绘制）</li>
+</ul>
+</li>
+<li><p><strong>优势</strong>：</p>
+<ul>
+<li>不依赖原生组件</li>
+<li>一致的跨平台表现</li>
+<li>高性能渲染</li>
+</ul>
+</li>
+</ol>
+<h3 id="3-Flutter-中的-Widget-是什么？它们的生命周期如何？"><a href="#3-Flutter-中的-Widget-是什么？它们的生命周期如何？" class="headerlink" title="3. Flutter 中的 Widget 是什么？它们的生命周期如何？"></a>3. Flutter 中的 Widget 是什么？它们的生命周期如何？</h3><p>Widget是Flutter中构建UI的基本单位：</p>
+<p><strong>生命周期</strong>：</p>
+<ol>
+<li>createState()</li>
+<li>initState()</li>
+<li>didChangeDependencies()</li>
+<li>build()</li>
+<li>didUpdateWidget()</li>
+<li>setState()</li>
+<li>dispose()</li>
+</ol>
+<figure class="highlight dart"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br></pre></td><td class="code"><pre><span class="line"><span class="class"><span class="keyword">class</span> <span class="title">MyWidget</span> <span class="keyword">extends</span> <span class="title">StatefulWidget</span> </span>&#123;</span><br><span class="line">  <span class="meta">@override</span></span><br><span class="line">  _MyWidgetState createState() =&gt; _MyWidgetState();</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="class"><span class="keyword">class</span> <span class="title">_MyWidgetState</span> <span class="keyword">extends</span> <span class="title">State</span>&lt;<span class="title">MyWidget</span>&gt; </span>&#123;</span><br><span class="line">  <span class="meta">@override</span></span><br><span class="line">  <span class="keyword">void</span> initState() &#123;</span><br><span class="line">    <span class="keyword">super</span>.initState();</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;初始化&quot;</span>);</span><br><span class="line">  &#125;</span><br><span class="line"></span><br><span class="line">  <span class="meta">@override</span></span><br><span class="line">  Widget build(BuildContext context) &#123;</span><br><span class="line">    <span class="keyword">return</span> Container();</span><br><span class="line">  &#125;</span><br><span class="line"></span><br><span class="line">  <span class="meta">@override</span></span><br><span class="line">  <span class="keyword">void</span> dispose() &#123;</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;销毁&quot;</span>);</span><br><span class="line">    <span class="keyword">super</span>.dispose();</span><br><span class="line">  &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<h3 id="4-Flutter-中的-StatefulWidget-和-StatelessWidget-有什么区别？"><a href="#4-Flutter-中的-StatefulWidget-和-StatelessWidget-有什么区别？" class="headerlink" title="4. Flutter 中的 StatefulWidget 和 StatelessWidget 有什么区别？"></a>4. Flutter 中的 StatefulWidget 和 StatelessWidget 有什么区别？</h3><ul>
+<li><strong>StatelessWidget</strong>：<ul>
+<li>不可变的Widget</li>
+<li>没有状态需要管理</li>
+<li>适用于纯展示型UI</li>
+</ul>
+</li>
+</ul>
+<figure class="highlight dart"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br></pre></td><td class="code"><pre><span class="line"><span class="class"><span class="keyword">class</span> <span class="title">MyStatelessWidget</span> <span class="keyword">extends</span> <span class="title">StatelessWidget</span> </span>&#123;</span><br><span class="line">  <span class="keyword">final</span> <span class="built_in">String</span> title;</span><br><span class="line"></span><br><span class="line">  MyStatelessWidget(&#123;<span class="keyword">required</span> <span class="keyword">this</span>.title&#125;);</span><br><span class="line"></span><br><span class="line">  <span class="meta">@override</span></span><br><span class="line">  Widget build(BuildContext context) &#123;</span><br><span class="line">    <span class="keyword">return</span> Text(title);</span><br><span class="line">  &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<ul>
+<li><strong>StatefulWidget</strong>：<ul>
+<li>可变的Widget</li>
+<li>维护状态</li>
+<li>可以动态更新UI</li>
+</ul>
+</li>
+</ul>
+<figure class="highlight dart"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br></pre></td><td class="code"><pre><span class="line"><span class="class"><span class="keyword">class</span> <span class="title">MyStatefulWidget</span> <span class="keyword">extends</span> <span class="title">StatefulWidget</span> </span>&#123;</span><br><span class="line">  <span class="meta">@override</span></span><br><span class="line">  _MyStatefulWidgetState createState() =&gt; _MyStatefulWidgetState();</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="class"><span class="keyword">class</span> <span class="title">_MyStatefulWidgetState</span> <span class="keyword">extends</span> <span class="title">State</span>&lt;<span class="title">MyStatefulWidget</span>&gt; </span>&#123;</span><br><span class="line">  <span class="built_in">int</span> _counter = <span class="number">0</span>;</span><br><span class="line"></span><br><span class="line">  <span class="keyword">void</span> _incrementCounter() &#123;</span><br><span class="line">    setState(() &#123;</span><br><span class="line">      _counter++;</span><br><span class="line">    &#125;);</span><br><span class="line">  &#125;</span><br><span class="line"></span><br><span class="line">  <span class="meta">@override</span></span><br><span class="line">  Widget build(BuildContext context) &#123;</span><br><span class="line">    <span class="keyword">return</span> Column(</span><br><span class="line">      children: [</span><br><span class="line">        Text(<span class="string">&quot;<span class="subst">$_counter</span>&quot;</span>),</span><br><span class="line">        ElevatedButton(</span><br><span class="line">          onPressed: _incrementCounter,</span><br><span class="line">          child: Text(<span class="string">&quot;增加&quot;</span>),</span><br><span class="line">        ),</span><br><span class="line">      ],</span><br><span class="line">    );</span><br><span class="line">  &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<h3 id="5-Flutter-中的状态管理有哪些方式？"><a href="#5-Flutter-中的状态管理有哪些方式？" class="headerlink" title="5. Flutter 中的状态管理有哪些方式？"></a>5. Flutter 中的状态管理有哪些方式？</h3><ol>
+<li><strong>setState</strong>：适用于简单的局部状态管理</li>
+</ol>
+<figure class="highlight dart"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">setState(() &#123;</span><br><span class="line">  _counter++;</span><br><span class="line">&#125;);</span><br></pre></td></tr></table></figure>
+
+<ol start="2">
+<li><strong>Provider</strong>：轻量级的状态管理解决方案</li>
+</ol>
+<figure class="highlight dart"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br></pre></td><td class="code"><pre><span class="line"><span class="class"><span class="keyword">class</span> <span class="title">CounterProvider</span> <span class="keyword">extends</span> <span class="title">ChangeNotifier</span> </span>&#123;</span><br><span class="line">  <span class="built_in">int</span> _count = <span class="number">0</span>;</span><br><span class="line">  <span class="built_in">int</span> <span class="keyword">get</span> count =&gt; _count;</span><br><span class="line"></span><br><span class="line">  <span class="keyword">void</span> increment() &#123;</span><br><span class="line">    _count++;</span><br><span class="line">    notifyListeners();</span><br><span class="line">  &#125;</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="comment">// 使用Provider</span></span><br><span class="line">ChangeNotifierProvider(</span><br><span class="line">  create: (_) =&gt; CounterProvider(),</span><br><span class="line">  child: MyApp(),</span><br><span class="line">);</span><br></pre></td></tr></table></figure>
+
+<ol start="3">
+<li><strong>Bloc</strong>：复杂应用的状态管理</li>
+<li><strong>GetX</strong>：功能全面的状态管理框架</li>
+<li><strong>Riverpod</strong>：Provider的改进版</li>
+</ol>
+<h3 id="6-Flutter-中的-InheritedWidget-是什么？它的作用是什么？"><a href="#6-Flutter-中的-InheritedWidget-是什么？它的作用是什么？" class="headerlink" title="6. Flutter 中的 InheritedWidget 是什么？它的作用是什么？"></a>6. Flutter 中的 InheritedWidget 是什么？它的作用是什么？</h3><p>InheritedWidget用于在Widget树中向下传递数据：</p>
+<figure class="highlight dart"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br></pre></td><td class="code"><pre><span class="line"><span class="class"><span class="keyword">class</span> <span class="title">MyInheritedWidget</span> <span class="keyword">extends</span> <span class="title">InheritedWidget</span> </span>&#123;</span><br><span class="line">  <span class="keyword">final</span> <span class="built_in">String</span> data;</span><br><span class="line"></span><br><span class="line">  MyInheritedWidget(&#123;<span class="keyword">required</span> <span class="keyword">this</span>.data, <span class="keyword">required</span> Widget child&#125;)</span><br><span class="line">      : <span class="keyword">super</span>(child: child);</span><br><span class="line"></span><br><span class="line">  <span class="keyword">static</span> MyInheritedWidget? of(BuildContext context) &#123;</span><br><span class="line">    <span class="keyword">return</span> context.dependOnInheritedWidgetOfExactType&lt;MyInheritedWidget&gt;();</span><br><span class="line">  &#125;</span><br><span class="line"></span><br><span class="line">  <span class="meta">@override</span></span><br><span class="line">  <span class="built_in">bool</span> updateShouldNotify(MyInheritedWidget oldWidget) &#123;</span><br><span class="line">    <span class="keyword">return</span> data != oldWidget.data;</span><br><span class="line">  &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<h3 id="7-Flutter-中的-Provider-包的作用是什么？如何使用？"><a href="#7-Flutter-中的-Provider-包的作用是什么？如何使用？" class="headerlink" title="7. Flutter 中的 Provider 包的作用是什么？如何使用？"></a>7. Flutter 中的 Provider 包的作用是什么？如何使用？</h3><p>Provider是一个状态管理包，用于依赖注入和状态共享：</p>
+<figure class="highlight dart"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment">// 定义数据模型</span></span><br><span class="line"><span class="class"><span class="keyword">class</span> <span class="title">Counter</span> <span class="keyword">extends</span> <span class="title">ChangeNotifier</span> </span>&#123;</span><br><span class="line">  <span class="built_in">int</span> _count = <span class="number">0</span>;</span><br><span class="line">  <span class="built_in">int</span> <span class="keyword">get</span> count =&gt; _count;</span><br><span class="line"></span><br><span class="line">  <span class="keyword">void</span> increment() &#123;</span><br><span class="line">    _count++;</span><br><span class="line">    notifyListeners();</span><br><span class="line">  &#125;</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="comment">// 提供数据</span></span><br><span class="line"><span class="keyword">void</span> main() &#123;</span><br><span class="line">  runApp(</span><br><span class="line">    ChangeNotifierProvider(</span><br><span class="line">      create: (_) =&gt; Counter(),</span><br><span class="line">      child: MyApp(),</span><br><span class="line">    ),</span><br><span class="line">  );</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="comment">// 使用数据</span></span><br><span class="line"><span class="class"><span class="keyword">class</span> <span class="title">CounterWidget</span> <span class="keyword">extends</span> <span class="title">StatelessWidget</span> </span>&#123;</span><br><span class="line">  <span class="meta">@override</span></span><br><span class="line">  Widget build(BuildContext context) &#123;</span><br><span class="line">    <span class="keyword">return</span> Consumer&lt;Counter&gt;(</span><br><span class="line">      builder: (context, counter, child) &#123;</span><br><span class="line">        <span class="keyword">return</span> Text(<span class="string">&quot;<span class="subst">$&#123;counter.count&#125;</span>&quot;</span>);</span><br><span class="line">      &#125;,</span><br><span class="line">    );</span><br><span class="line">  &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<h3 id="8-Flutter-中的布局（Layout）是如何实现的？"><a href="#8-Flutter-中的布局（Layout）是如何实现的？" class="headerlink" title="8. Flutter 中的布局（Layout）是如何实现的？"></a>8. Flutter 中的布局（Layout）是如何实现的？</h3><p>Flutter使用各种布局Widget来组织UI：</p>
+<figure class="highlight dart"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br></pre></td><td class="code"><pre><span class="line"><span class="class"><span class="keyword">class</span> <span class="title">LayoutExample</span> <span class="keyword">extends</span> <span class="title">StatelessWidget</span> </span>&#123;</span><br><span class="line">  <span class="meta">@override</span></span><br><span class="line">  Widget build(BuildContext context) &#123;</span><br><span class="line">    <span class="keyword">return</span> Column(</span><br><span class="line">      children: [</span><br><span class="line">        <span class="comment">// 行布局</span></span><br><span class="line">        Row(</span><br><span class="line">          mainAxisAlignment: MainAxisAlignment.spaceEvenly,</span><br><span class="line">          children: [</span><br><span class="line">            Icon(Icons.star),</span><br><span class="line">            Icon(Icons.star),</span><br><span class="line">            Icon(Icons.star),</span><br><span class="line">          ],</span><br><span class="line">        ),</span><br><span class="line">        <span class="comment">// 弹性布局</span></span><br><span class="line">        Expanded(</span><br><span class="line">          child: Container(</span><br><span class="line">            color: Colors.blue,</span><br><span class="line">            child: Center(child: Text(<span class="string">&#x27;Expanded Area&#x27;</span>)),</span><br><span class="line">          ),</span><br><span class="line">        ),</span><br><span class="line">        <span class="comment">// 堆叠布局</span></span><br><span class="line">        Stack(</span><br><span class="line">          children: [</span><br><span class="line">            Container(width: <span class="number">100</span>, height: <span class="number">100</span>, color: Colors.red),</span><br><span class="line">            Positioned(</span><br><span class="line">              top: <span class="number">10</span>,</span><br><span class="line">              left: <span class="number">10</span>,</span><br><span class="line">              child: Icon(Icons.add),</span><br><span class="line">            ),</span><br><span class="line">          ],</span><br><span class="line">        ),</span><br><span class="line">      ],</span><br><span class="line">    );</span><br><span class="line">  &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<h3 id="9-Flutter-中的动画（Animation）是如何实现的？"><a href="#9-Flutter-中的动画（Animation）是如何实现的？" class="headerlink" title="9. Flutter 中的动画（Animation）是如何实现的？"></a>9. Flutter 中的动画（Animation）是如何实现的？</h3><p>Flutter提供了丰富的动画支持：</p>
+<figure class="highlight dart"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br><span class="line">40</span><br><span class="line">41</span><br><span class="line">42</span><br></pre></td><td class="code"><pre><span class="line"><span class="class"><span class="keyword">class</span> <span class="title">AnimationExample</span> <span class="keyword">extends</span> <span class="title">StatefulWidget</span> </span>&#123;</span><br><span class="line">  <span class="meta">@override</span></span><br><span class="line">  _AnimationExampleState createState() =&gt; _AnimationExampleState();</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="class"><span class="keyword">class</span> <span class="title">_AnimationExampleState</span> <span class="keyword">extends</span> <span class="title">State</span>&lt;<span class="title">AnimationExample</span>&gt;</span></span><br><span class="line"><span class="class">    <span class="title">with</span> <span class="title">SingleTickerProviderStateMixin</span> </span>&#123;</span><br><span class="line">  <span class="keyword">late</span> AnimationController _controller;</span><br><span class="line">  <span class="keyword">late</span> Animation&lt;<span class="built_in">double</span>&gt; _animation;</span><br><span class="line"></span><br><span class="line">  <span class="meta">@override</span></span><br><span class="line">  <span class="keyword">void</span> initState() &#123;</span><br><span class="line">    <span class="keyword">super</span>.initState();</span><br><span class="line">    _controller = AnimationController(</span><br><span class="line">      duration: <span class="keyword">const</span> <span class="built_in">Duration</span>(seconds: <span class="number">2</span>),</span><br><span class="line">      vsync: <span class="keyword">this</span>,</span><br><span class="line">    );</span><br><span class="line">    _animation = CurvedAnimation(</span><br><span class="line">      parent: _controller,</span><br><span class="line">      curve: Curves.easeIn,</span><br><span class="line">    );</span><br><span class="line">    _controller.forward();</span><br><span class="line">  &#125;</span><br><span class="line"></span><br><span class="line">  <span class="meta">@override</span></span><br><span class="line">  Widget build(BuildContext context) &#123;</span><br><span class="line">    <span class="keyword">return</span> FadeTransition(</span><br><span class="line">      opacity: _animation,</span><br><span class="line">      child: Container(</span><br><span class="line">        width: <span class="number">200</span>,</span><br><span class="line">        height: <span class="number">200</span>,</span><br><span class="line">        color: Colors.blue,</span><br><span class="line">      ),</span><br><span class="line">    );</span><br><span class="line">  &#125;</span><br><span class="line"></span><br><span class="line">  <span class="meta">@override</span></span><br><span class="line">  <span class="keyword">void</span> dispose() &#123;</span><br><span class="line">    _controller.dispose();</span><br><span class="line">    <span class="keyword">super</span>.dispose();</span><br><span class="line">  &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<h3 id="10-Flutter-中的路由（Routing）和导航（Navigation）是如何实现的？"><a href="#10-Flutter-中的路由（Routing）和导航（Navigation）是如何实现的？" class="headerlink" title="10. Flutter 中的路由（Routing）和导航（Navigation）是如何实现的？"></a>10. Flutter 中的路由（Routing）和导航（Navigation）是如何实现的？</h3><p>Flutter使用Navigator来管理路由：</p>
+<figure class="highlight dart"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment">// 路由定义</span></span><br><span class="line"><span class="keyword">final</span> <span class="built_in">Map</span>&lt;<span class="built_in">String</span>, WidgetBuilder&gt; routes = &#123;</span><br><span class="line">  <span class="string">&#x27;/&#x27;</span>: (context) =&gt; HomeScreen(),</span><br><span class="line">  <span class="string">&#x27;/detail&#x27;</span>: (context) =&gt; DetailScreen(),</span><br><span class="line">&#125;;</span><br><span class="line"></span><br><span class="line"><span class="comment">// 基本导航</span></span><br><span class="line">Navigator.of(context).pushNamed(<span class="string">&#x27;/detail&#x27;</span>);</span><br><span class="line"></span><br><span class="line"><span class="comment">// 带参数的导航</span></span><br><span class="line"><span class="class"><span class="keyword">class</span> <span class="title">DetailScreen</span> <span class="keyword">extends</span> <span class="title">StatelessWidget</span> </span>&#123;</span><br><span class="line">  <span class="meta">@override</span></span><br><span class="line">  Widget build(BuildContext context) &#123;</span><br><span class="line">    <span class="keyword">final</span> args = ModalRoute.of(context)!.settings.arguments <span class="keyword">as</span> <span class="built_in">Map</span>;</span><br><span class="line">    <span class="keyword">return</span> Scaffold(</span><br><span class="line">      appBar: AppBar(title: Text(<span class="string">&#x27;详情&#x27;</span>)),</span><br><span class="line">      body: Center(child: Text(args[<span class="string">&#x27;title&#x27;</span>])),</span><br><span class="line">    );</span><br><span class="line">  &#125;</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="comment">// 使用参数导航</span></span><br><span class="line">Navigator.of(context).pushNamed(</span><br><span class="line">  <span class="string">&#x27;/detail&#x27;</span>,</span><br><span class="line">  arguments: &#123;<span class="string">&#x27;title&#x27;</span>: <span class="string">&#x27;商品详情&#x27;</span>&#125;,</span><br><span class="line">);</span><br></pre></td></tr></table></figure>
+
+<h3 id="11-Flutter-中的插件（Plugin）和包（Package）有什么区别？"><a href="#11-Flutter-中的插件（Plugin）和包（Package）有什么区别？" class="headerlink" title="11. Flutter 中的插件（Plugin）和包（Package）有什么区别？"></a>11. Flutter 中的插件（Plugin）和包（Package）有什么区别？</h3><ul>
+<li><p><strong>Plugin</strong>：</p>
+<ul>
+<li>包含平台特定代码</li>
+<li>需要与原生平台交互</li>
+<li>例如：相机、地理位置等功能</li>
+</ul>
+</li>
+<li><p><strong>Package</strong>：</p>
+<ul>
+<li>纯Dart代码实现</li>
+<li>不需要平台特定代码</li>
+<li>例如：状态管理、工具类等</li>
+</ul>
+</li>
+</ul>
+<h3 id="12-Flutter-中的-BuildContext-是什么？它的作用是什么？"><a href="#12-Flutter-中的-BuildContext-是什么？它的作用是什么？" class="headerlink" title="12. Flutter 中的 BuildContext 是什么？它的作用是什么？"></a>12. Flutter 中的 BuildContext 是什么？它的作用是什么？</h3><p>BuildContext代表了Widget树中Widget的位置：</p>
+<figure class="highlight dart"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br></pre></td><td class="code"><pre><span class="line"><span class="class"><span class="keyword">class</span> <span class="title">ContextExample</span> <span class="keyword">extends</span> <span class="title">StatelessWidget</span> </span>&#123;</span><br><span class="line">  <span class="meta">@override</span></span><br><span class="line">  Widget build(BuildContext context) &#123;</span><br><span class="line">    <span class="comment">// 获取主题数据</span></span><br><span class="line">    <span class="keyword">final</span> theme = Theme.of(context);</span><br><span class="line">    </span><br><span class="line">    <span class="comment">// 获取屏幕尺寸</span></span><br><span class="line">    <span class="keyword">final</span> size = MediaQuery.of(context).size;</span><br><span class="line">    </span><br><span class="line">    <span class="comment">// 获取当前路由名称</span></span><br><span class="line">    <span class="keyword">final</span> routeName = ModalRoute.of(context)?.settings.name;</span><br><span class="line">    </span><br><span class="line">    <span class="keyword">return</span> Container();</span><br><span class="line">  &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<h3 id="13-Flutter-中的-Keys-有什么作用？"><a href="#13-Flutter-中的-Keys-有什么作用？" class="headerlink" title="13. Flutter 中的 Keys 有什么作用？"></a>13. Flutter 中的 Keys 有什么作用？</h3><p>Keys用于在Widget树重建时维护状态和标识Widget：</p>
+<figure class="highlight dart"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br></pre></td><td class="code"><pre><span class="line"><span class="class"><span class="keyword">class</span> <span class="title">KeyExample</span> <span class="keyword">extends</span> <span class="title">StatelessWidget</span> </span>&#123;</span><br><span class="line">  <span class="meta">@override</span></span><br><span class="line">  Widget build(BuildContext context) &#123;</span><br><span class="line">    <span class="keyword">return</span> Column(</span><br><span class="line">      children: [</span><br><span class="line">        <span class="comment">// 使用ValueKey</span></span><br><span class="line">        ListTile(</span><br><span class="line">          key: ValueKey(<span class="string">&#x27;item1&#x27;</span>),</span><br><span class="line">          title: Text(<span class="string">&#x27;Item 1&#x27;</span>),</span><br><span class="line">        ),</span><br><span class="line">        <span class="comment">// 使用ObjectKey</span></span><br><span class="line">        ListTile(</span><br><span class="line">          key: ObjectKey(<span class="built_in">DateTime</span>.now()),</span><br><span class="line">          title: Text(<span class="string">&#x27;Item 2&#x27;</span>),</span><br><span class="line">        ),</span><br><span class="line">      ],</span><br><span class="line">    );</span><br><span class="line">  &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<h3 id="14-Flutter-中的-GlobalKey-和-LocalKey-有什么区别？"><a href="#14-Flutter-中的-GlobalKey-和-LocalKey-有什么区别？" class="headerlink" title="14. Flutter 中的 GlobalKey 和 LocalKey 有什么区别？"></a>14. Flutter 中的 GlobalKey 和 LocalKey 有什么区别？</h3><ul>
+<li><p><strong>LocalKey</strong>：</p>
+<ul>
+<li>在同一父Widget下唯一</li>
+<li>包括ValueKey、ObjectKey、UniqueKey</li>
+</ul>
+</li>
+<li><p><strong>GlobalKey</strong>：</p>
+<ul>
+<li>在整个应用中唯一</li>
+<li>可以访问State对象和Widget</li>
+</ul>
+</li>
+</ul>
+<figure class="highlight dart"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br></pre></td><td class="code"><pre><span class="line"><span class="class"><span class="keyword">class</span> <span class="title">GlobalKeyExample</span> <span class="keyword">extends</span> <span class="title">StatefulWidget</span> </span>&#123;</span><br><span class="line">  <span class="keyword">final</span> GlobalKey&lt;_GlobalKeyExampleState&gt; key = GlobalKey();</span><br><span class="line">  </span><br><span class="line">  <span class="meta">@override</span></span><br><span class="line">  _GlobalKeyExampleState createState() =&gt; _GlobalKeyExampleState();</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="class"><span class="keyword">class</span> <span class="title">_GlobalKeyExampleState</span> <span class="keyword">extends</span> <span class="title">State</span>&lt;<span class="title">GlobalKeyExample</span>&gt; </span>&#123;</span><br><span class="line">  <span class="built_in">int</span> counter = <span class="number">0</span>;</span><br><span class="line">  </span><br><span class="line">  <span class="keyword">void</span> increment() &#123;</span><br><span class="line">    setState(() &#123;</span><br><span class="line">      counter++;</span><br><span class="line">    &#125;);</span><br><span class="line">  &#125;</span><br><span class="line">  </span><br><span class="line">  <span class="meta">@override</span></span><br><span class="line">  Widget build(BuildContext context) &#123;</span><br><span class="line">    <span class="keyword">return</span> Text(<span class="string">&#x27;<span class="subst">$counter</span>&#x27;</span>);</span><br><span class="line">  &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<h3 id="15-Flutter-中的-setState-方法的作用是什么？"><a href="#15-Flutter-中的-setState-方法的作用是什么？" class="headerlink" title="15. Flutter 中的 setState 方法的作用是什么？"></a>15. Flutter 中的 setState 方法的作用是什么？</h3><p>setState用于通知框架状态已更改：</p>
+<figure class="highlight dart"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br></pre></td><td class="code"><pre><span class="line"><span class="class"><span class="keyword">class</span> <span class="title">SetStateExample</span> <span class="keyword">extends</span> <span class="title">StatefulWidget</span> </span>&#123;</span><br><span class="line">  <span class="meta">@override</span></span><br><span class="line">  _SetStateExampleState createState() =&gt; _SetStateExampleState();</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="class"><span class="keyword">class</span> <span class="title">_SetStateExampleState</span> <span class="keyword">extends</span> <span class="title">State</span>&lt;<span class="title">SetStateExample</span>&gt; </span>&#123;</span><br><span class="line">  <span class="built_in">int</span> _counter = <span class="number">0</span>;</span><br><span class="line"></span><br><span class="line">  <span class="keyword">void</span> _incrementCounter() &#123;</span><br><span class="line">    <span class="comment">// 调用setState通知框架更新UI</span></span><br><span class="line">    setState(() &#123;</span><br><span class="line">      _counter++;</span><br><span class="line">    &#125;);</span><br><span class="line">  &#125;</span><br><span class="line"></span><br><span class="line">  <span class="meta">@override</span></span><br><span class="line">  Widget build(BuildContext context) &#123;</span><br><span class="line">    <span class="keyword">return</span> Column(</span><br><span class="line">      children: [</span><br><span class="line">        Text(<span class="string">&#x27;<span class="subst">$_counter</span>&#x27;</span>),</span><br><span class="line">        ElevatedButton(</span><br><span class="line">          onPressed: _incrementCounter,</span><br><span class="line">          child: Text(<span class="string">&#x27;增加&#x27;</span>),</span><br><span class="line">        ),</span><br><span class="line">      ],</span><br><span class="line">    );</span><br><span class="line">  &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<h3 id="16-Flutter-中的-FutureBuilder-和-StreamBuilder-有什么区别？"><a href="#16-Flutter-中的-FutureBuilder-和-StreamBuilder-有什么区别？" class="headerlink" title="16. Flutter 中的 FutureBuilder 和 StreamBuilder 有什么区别？"></a>16. Flutter 中的 FutureBuilder 和 StreamBuilder 有什么区别？</h3><ul>
+<li><strong>FutureBuilder</strong>：用于处理单次异步操作</li>
+<li><strong>StreamBuilder</strong>：用于处理连续的异步事件流</li>
+</ul>
+<figure class="highlight dart"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment">// FutureBuilder示例</span></span><br><span class="line">FutureBuilder&lt;<span class="built_in">String</span>&gt;(</span><br><span class="line">  future: fetchData(),</span><br><span class="line">  builder: (context, snapshot) &#123;</span><br><span class="line">    <span class="keyword">if</span> (snapshot.hasData) &#123;</span><br><span class="line">      <span class="keyword">return</span> Text(snapshot.data!);</span><br><span class="line">    &#125; <span class="keyword">else</span> <span class="keyword">if</span> (snapshot.hasError) &#123;</span><br><span class="line">      <span class="keyword">return</span> Text(<span class="string">&#x27;Error: <span class="subst">$&#123;snapshot.error&#125;</span>&#x27;</span>);</span><br><span class="line">    &#125;</span><br><span class="line">    <span class="keyword">return</span> CircularProgressIndicator();</span><br><span class="line">  &#125;,</span><br><span class="line">);</span><br><span class="line"></span><br><span class="line"><span class="comment">// StreamBuilder示例</span></span><br><span class="line">StreamBuilder&lt;<span class="built_in">int</span>&gt;(</span><br><span class="line">  stream: countStream(),</span><br><span class="line">  builder: (context, snapshot) &#123;</span><br><span class="line">    <span class="keyword">if</span> (snapshot.hasData) &#123;</span><br><span class="line">      <span class="keyword">return</span> Text(<span class="string">&#x27;<span class="subst">$&#123;snapshot.data&#125;</span>&#x27;</span>);</span><br><span class="line">    &#125;</span><br><span class="line">    <span class="keyword">return</span> CircularProgressIndicator();</span><br><span class="line">  &#125;,</span><br><span class="line">);</span><br></pre></td></tr></table></figure>
+
+<h3 id="17-Flutter-中的-Navigator-是如何管理路由的？"><a href="#17-Flutter-中的-Navigator-是如何管理路由的？" class="headerlink" title="17. Flutter 中的 Navigator 是如何管理路由的？"></a>17. Flutter 中的 Navigator 是如何管理路由的？</h3><p>Navigator使用栈结构管理路由：</p>
+<figure class="highlight dart"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment">// 基本导航操作</span></span><br><span class="line"><span class="class"><span class="keyword">class</span> <span class="title">NavigationExample</span> <span class="keyword">extends</span> <span class="title">StatelessWidget</span> </span>&#123;</span><br><span class="line">  <span class="meta">@override</span></span><br><span class="line">  Widget build(BuildContext context) &#123;</span><br><span class="line">    <span class="keyword">return</span> Column(</span><br><span class="line">      children: [</span><br><span class="line">        <span class="comment">// 跳转到新页面</span></span><br><span class="line">        ElevatedButton(</span><br><span class="line">          onPressed: () =&gt; Navigator.push(</span><br><span class="line">            context,</span><br><span class="line">            MaterialPageRoute(builder: (context) =&gt; SecondScreen()),</span><br><span class="line">          ),</span><br><span class="line">          child: Text(<span class="string">&#x27;跳转&#x27;</span>),</span><br><span class="line">        ),</span><br><span class="line">        <span class="comment">// 返回上一页</span></span><br><span class="line">        ElevatedButton(</span><br><span class="line">          onPressed: () =&gt; Navigator.pop(context),</span><br><span class="line">          child: Text(<span class="string">&#x27;返回&#x27;</span>),</span><br><span class="line">        ),</span><br><span class="line">        <span class="comment">// 替换当前页面</span></span><br><span class="line">        ElevatedButton(</span><br><span class="line">          onPressed: () =&gt; Navigator.pushReplacement(</span><br><span class="line">            context,</span><br><span class="line">            MaterialPageRoute(builder: (context) =&gt; ThirdScreen()),</span><br><span class="line">          ),</span><br><span class="line">          child: Text(<span class="string">&#x27;替换&#x27;</span>),</span><br><span class="line">        ),</span><br><span class="line">      ],</span><br><span class="line">    );</span><br><span class="line">  &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<h3 id="18-Flutter-中的-Hero-动画是如何实现的？"><a href="#18-Flutter-中的-Hero-动画是如何实现的？" class="headerlink" title="18. Flutter 中的 Hero 动画是如何实现的？"></a>18. Flutter 中的 Hero 动画是如何实现的？</h3><p>Hero动画用于在页面转换时创建共享元素动画：</p>
+<figure class="highlight dart"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment">// 第一个页面</span></span><br><span class="line"><span class="class"><span class="keyword">class</span> <span class="title">FirstScreen</span> <span class="keyword">extends</span> <span class="title">StatelessWidget</span> </span>&#123;</span><br><span class="line">  <span class="meta">@override</span></span><br><span class="line">  Widget build(BuildContext context) &#123;</span><br><span class="line">    <span class="keyword">return</span> GestureDetector(</span><br><span class="line">      onTap: () =&gt; Navigator.push(</span><br><span class="line">        context,</span><br><span class="line">        MaterialPageRoute(builder: (context) =&gt; SecondScreen()),</span><br><span class="line">      ),</span><br><span class="line">      child: Hero(</span><br><span class="line">        tag: <span class="string">&#x27;imageHero&#x27;</span>,</span><br><span class="line">        child: Image.network(<span class="string">&#x27;https://example.com/image.jpg&#x27;</span>),</span><br><span class="line">      ),</span><br><span class="line">    );</span><br><span class="line">  &#125;</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="comment">// 第二个页面</span></span><br><span class="line"><span class="class"><span class="keyword">class</span> <span class="title">SecondScreen</span> <span class="keyword">extends</span> <span class="title">StatelessWidget</span> </span>&#123;</span><br><span class="line">  <span class="meta">@override</span></span><br><span class="line">  Widget build(BuildContext context) &#123;</span><br><span class="line">    <span class="keyword">return</span> Hero(</span><br><span class="line">      tag: <span class="string">&#x27;imageHero&#x27;</span>,</span><br><span class="line">      child: Image.network(<span class="string">&#x27;https://example.com/image.jpg&#x27;</span>),</span><br><span class="line">    );</span><br><span class="line">  &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<h3 id="19-Flutter-中的-CustomPainter-是什么？如何使用？"><a href="#19-Flutter-中的-CustomPainter-是什么？如何使用？" class="headerlink" title="19. Flutter 中的 CustomPainter 是什么？如何使用？"></a>19. Flutter 中的 CustomPainter 是什么？如何使用？</h3><p>CustomPainter用于绘制自定义图形：</p>
+<figure class="highlight dart"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br></pre></td><td class="code"><pre><span class="line"><span class="class"><span class="keyword">class</span> <span class="title">MyPainter</span> <span class="keyword">extends</span> <span class="title">CustomPainter</span> </span>&#123;</span><br><span class="line">  <span class="meta">@override</span></span><br><span class="line">  <span class="keyword">void</span> paint(Canvas canvas, Size size) &#123;</span><br><span class="line">    <span class="keyword">final</span> paint = Paint()</span><br><span class="line">      ..color = Colors.blue</span><br><span class="line">      ..strokeWidth = <span class="number">4</span></span><br><span class="line">      ..style = PaintingStyle.stroke;</span><br><span class="line"></span><br><span class="line">    canvas.drawCircle(</span><br><span class="line">      Offset(size.width / <span class="number">2</span>, size.height / <span class="number">2</span>),</span><br><span class="line">      <span class="number">100</span>,</span><br><span class="line">      paint,</span><br><span class="line">    );</span><br><span class="line">  &#125;</span><br><span class="line"></span><br><span class="line">  <span class="meta">@override</span></span><br><span class="line">  <span class="built_in">bool</span> shouldRepaint(CustomPainter oldDelegate) =&gt; <span class="keyword">false</span>;</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="comment">// 使用CustomPainter</span></span><br><span class="line"><span class="class"><span class="keyword">class</span> <span class="title">PainterExample</span> <span class="keyword">extends</span> <span class="title">StatelessWidget</span> </span>&#123;</span><br><span class="line">  <span class="meta">@override</span></span><br><span class="line">  Widget build(BuildContext context) &#123;</span><br><span class="line">    <span class="keyword">return</span> CustomPaint(</span><br><span class="line">      painter: MyPainter(),</span><br><span class="line">      size: Size(<span class="number">200</span>, <span class="number">200</span>),</span><br><span class="line">    );</span><br><span class="line">  &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<h3 id="20-Flutter-中的-RenderObject-是什么？它的作用是什么？"><a href="#20-Flutter-中的-RenderObject-是什么？它的作用是什么？" class="headerlink" title="20. Flutter 中的 RenderObject 是什么？它的作用是什么？"></a>20. Flutter 中的 RenderObject 是什么？它的作用是什么？</h3><p>RenderObject是Flutter渲染系统的核心：</p>
+<ul>
+<li>负责布局和绘制</li>
+<li>维护渲染树</li>
+<li>处理用户输入</li>
+</ul>
+<figure class="highlight dart"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br></pre></td><td class="code"><pre><span class="line"><span class="class"><span class="keyword">class</span> <span class="title">CustomRenderBox</span> <span class="keyword">extends</span> <span class="title">RenderBox</span> </span>&#123;</span><br><span class="line">  <span class="meta">@override</span></span><br><span class="line">  <span class="keyword">void</span> performLayout() &#123;</span><br><span class="line">    size = constraints.biggest;</span><br><span class="line">  &#125;</span><br><span class="line"></span><br><span class="line">  <span class="meta">@override</span></span><br><span class="line">  <span class="keyword">void</span> paint(PaintingContext context, Offset offset) &#123;</span><br><span class="line">    context.canvas.drawRect(</span><br><span class="line">      offset &amp; size,</span><br><span class="line">      Paint()..color = Colors.blue,</span><br><span class="line">    );</span><br><span class="line">  &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+      
+    </div>
+
+    
+    
+    
+      <footer class="post-footer">
+        <div class="post-eof"></div>
+      </footer>
+  </article>
+  
+  
+  
+
+      
+  
+  
+  <article itemscope itemtype="http://schema.org/Article" class="post-block" lang="zh-CN">
+    <link itemprop="mainEntityOfPage" href="https://mjianqing.github.io/blog/2025/01/17/iOS%E5%BC%80%E5%8F%91%E8%80%85%E5%AD%A6%E4%B9%A0Flutter%E7%AC%AC%E4%B8%80%E8%AF%BE/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="https://github.com/mjianqing.png">
+      <meta itemprop="name" content="见青">
+      <meta itemprop="description" content="沉舟侧畔千帆过,轻舟已过万重山">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="见青知春">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          
+            <a href="/blog/2025/01/17/iOS%E5%BC%80%E5%8F%91%E8%80%85%E5%AD%A6%E4%B9%A0Flutter%E7%AC%AC%E4%B8%80%E8%AF%BE/" class="post-title-link" itemprop="url">给 UIKit 开发者的 Flutter 指南 powered by ChatGPT</a>
+        </h2>
+
+        <div class="post-meta">
+            <span class="post-meta-item">
+              <span class="post-meta-item-icon">
+                <i class="far fa-calendar"></i>
+              </span>
+              <span class="post-meta-item-text">发表于</span>
+
+              <time title="创建时间：2025-01-17 10:00:00" itemprop="dateCreated datePublished" datetime="2025-01-17T10:00:00+08:00">2025-01-17</time>
+            </span>
+            <span class="post-meta-item">
+              <span class="post-meta-item-icon">
+                <i class="far fa-folder"></i>
+              </span>
+              <span class="post-meta-item-text">分类于</span>
+                <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+                  <a href="/blog/categories/Flutter/" itemprop="url" rel="index"><span itemprop="name">Flutter</span></a>
+                </span>
+            </span>
+
+          
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+
+      
+          <h1 id="给-UIKit-开发者的-Flutter-指南"><a href="#给-UIKit-开发者的-Flutter-指南" class="headerlink" title="给 UIKit 开发者的 Flutter 指南"></a>给 UIKit 开发者的 Flutter 指南</h1><p>这份指南旨在帮助 UIKit 开发者将现有的 iOS 开发经验应用到 Flutter 开发中。</p>
+<h2 id="视图与组件（Views-vs-Widgets）"><a href="#视图与组件（Views-vs-Widgets）" class="headerlink" title="视图与组件（Views vs. Widgets）"></a>视图与组件（Views vs. Widgets）</h2><ul>
+<li><strong>Flutter 中的 Widget</strong>：Flutter 中 Widget 是构建 UI 的基本单元，与 UIKit 中的 UIView 类似，但有本质区别。Widget 是不可变的，当需要更新 UI 时，Flutter 会创建新的 Widget 实例树。</li>
+<li><strong>StatelessWidget 与 StatefulWidget</strong>：StatelessWidget 是没有状态的，一旦构建就不会改变；StatefulWidget 则包含状态，可以在运行时更新。例如，一个不变的 logo 可以用 StatelessWidget 表示，而需要根据 HTTP 请求动态更新的 UI 则需用 StatefulWidget。</li>
+</ul>
+<h2 id="更新-Widget"><a href="#更新-Widget" class="headerlink" title="更新 Widget"></a>更新 Widget</h2><ul>
+<li><strong>状态管理</strong>：在 Flutter 中，通过改变 Widget 的状态来更新 UI。StatefulWidget 的状态对象（State）会在 Widget 树重建时保留，不会丢失。</li>
+</ul>
+<h2 id="布局（Layout）"><a href="#布局（Layout）" class="headerlink" title="布局（Layout）"></a>布局（Layout）</h2><ul>
+<li><strong>布局声明</strong>：在 Flutter 中，通过编写代码来声明布局，构建 Widget 树。例如，使用 Scaffold、AppBar 和 Center 等 Widget 来构建界面。</li>
+<li><strong>动态更新布局</strong>：可以通过控制父 Widget 返回的子 Widget 来动态添加或移除子 Widget，这与 UIKit 中的 addSubview 和 removeFromSuperview 不同。</li>
+</ul>
+<h2 id="动画（Animations）"><a href="#动画（Animations）" class="headerlink" title="动画（Animations）"></a>动画（Animations）</h2><ul>
+<li><strong>动画库</strong>：Flutter 提供了动画库，使用 AnimationController 来控制动画的播放、暂停等。例如，使用 CurvedAnimation 可以实现沿着特定曲线的动画效果。</li>
+</ul>
+<h2 id="屏幕绘制（Drawing-on-the-screen）"><a href="#屏幕绘制（Drawing-on-the-screen）" class="headerlink" title="屏幕绘制（Drawing on the screen）"></a>屏幕绘制（Drawing on the screen）</h2><ul>
+<li><strong>CustomPaint 与 CustomPainter</strong>：Flutter 提供了基于 Canvas 类的 API，通过 CustomPaint 和 CustomPainter 来绘制图形。例如，实现一个签名绘制功能。</li>
+</ul>
+<h2 id="透明度（Widget-opacity）"><a href="#透明度（Widget-opacity）" class="headerlink" title="透明度（Widget opacity）"></a>透明度（Widget opacity）</h2><ul>
+<li><strong>Opacity Widget</strong>：在 Flutter 中，通常需要使用 Opacity Widget 来设置 Widget 的透明度，与 UIKit 中的.alpha 属性类似。</li>
+</ul>
+<h2 id="自定义-Widget（Custom-Widgets）"><a href="#自定义-Widget（Custom-Widgets）" class="headerlink" title="自定义 Widget（Custom Widgets）"></a>自定义 Widget（Custom Widgets）</h2><ul>
+<li><strong>组合而非继承</strong>：在 Flutter 中，通过组合小的 Widget 来构建自定义 Widget，而不是通过继承。例如，创建一个包含标签的 CustomButton，而不是继承 ElevatedButton。</li>
+</ul>
+<h2 id="依赖管理（Managing-dependencies）"><a href="#依赖管理（Managing-dependencies）" class="headerlink" title="依赖管理（Managing dependencies）"></a>依赖管理（Managing dependencies）</h2><ul>
+<li><strong>Pubspec.yaml</strong>：Flutter 使用 Dart 的构建系统和 Pub 包管理器来处理依赖。通过 pubspec.yaml 文件来声明外部依赖，而不是使用 CocoaPods。</li>
+</ul>
+<h2 id="导航（Navigation）"><a href="#导航（Navigation）" class="headerlink" title="导航（Navigation）"></a>导航（Navigation）</h2><ul>
+<li><strong>Navigator 与 Routes</strong>：Flutter 中使用 Navigator 和 Routes 来管理页面导航，类似于 UIKit 中的 UINavigationController。可以通过 push 和 pop 方法来导航到不同的页面。</li>
+</ul>
+<h2 id="多语言支持（Localization）"><a href="#多语言支持（Localization）" class="headerlink" title="多语言支持（Localization）"></a>多语言支持（Localization）</h2><ul>
+<li><strong>flutter_localizations 包</strong>：Flutter 使用 flutter_localizations 包来支持多语言，需要在 app widget 中指定 localizationsDelegates 和支持的 locales。</li>
+</ul>
+<h2 id="视图控制器（ViewControllers）"><a href="#视图控制器（ViewControllers）" class="headerlink" title="视图控制器（ViewControllers）"></a>视图控制器（ViewControllers）</h2><ul>
+<li><strong>WidgetsBinding 观察者</strong>：Flutter 中没有 ViewController 的概念，但可以通过 WidgetsBinding 观察者来监听应用的生命周期事件，如 inactive、paused、resumed 等。</li>
+</ul>
+<h2 id="列表视图（List-view）"><a href="#列表视图（List-view）" class="headerlink" title="列表视图（List view）"></a>列表视图（List view）</h2><ul>
+<li><strong>ListView</strong>：Flutter 中使用 ListView 来显示列表，可以通过 ListView.builder 来高效地构建动态列表或大数据量的列表。</li>
+</ul>
+<h2 id="事件处理（Gesture-detection-and-touch-event-handling）"><a href="#事件处理（Gesture-detection-and-touch-event-handling）" class="headerlink" title="事件处理（Gesture detection and touch event handling）"></a>事件处理（Gesture detection and touch event handling）</h2><ul>
+<li><strong>GestureDetector</strong>：Flutter 中使用 GestureDetector 来处理各种手势事件，如点击、双击、长按、拖动等。</li>
+</ul>
+<h2 id="主题与样式（Themes-styles-and-media）"><a href="#主题与样式（Themes-styles-and-media）" class="headerlink" title="主题与样式（Themes, styles, and media）"></a>主题与样式（Themes, styles, and media）</h2><ul>
+<li><strong>MaterialApp 与 Cupertino</strong>：Flutter 提供了 Material Design 和 Cupertino 风格的组件库，以适应不同的设计语言。可以通过 ThemeData 来定制主题颜色和样式。</li>
+</ul>
+<h2 id="字体与图片（Fonts-and-images）"><a href="#字体与图片（Fonts-and-images）" class="headerlink" title="字体与图片（Fonts and images）"></a>字体与图片（Fonts and images）</h2><ul>
+<li><strong>自定义字体</strong>：在 Flutter 中，通过在 pubspec.yaml 中声明字体文件来使用自定义字体。</li>
+<li><strong>图片资源</strong>：图片和其他资源作为资产（assets）管理，通过 AssetBundle 来访问。</li>
+</ul>
+<h2 id="表单输入（Form-input）"><a href="#表单输入（Form-input）" class="headerlink" title="表单输入（Form input）"></a>表单输入（Form input）</h2><ul>
+<li><strong>TextEditingController</strong>：在 Flutter 中，使用 TextEditingController 来获取用户输入，可以通过 InputDecoration 来设置提示文本和错误信息。</li>
+</ul>
+<h2 id="异步编程（Threading-asynchronicity）"><a href="#异步编程（Threading-asynchronicity）" class="headerlink" title="异步编程（Threading &amp; asynchronicity）"></a>异步编程（Threading &amp; asynchronicity）</h2><ul>
+<li><strong>Dart 的异步模型</strong>：Dart 是单线程的，但支持异步编程。使用 async&#x2F;await 来处理网络请求等异步操作，避免 UI 卡顿。对于计算密集型任务，可以使用 Isolate 来利用多核 CPU。</li>
+</ul>
+<h2 id="网络请求（Making-network-requests）"><a href="#网络请求（Making-network-requests）" class="headerlink" title="网络请求（Making network requests）"></a>网络请求（Making network requests）</h2><ul>
+<li><strong>http 包</strong>：Flutter 中使用 http 包来简化网络请求，通过 await http.get() 等方法来获取数据。</li>
+</ul>
+<h2 id="进度指示（Progress-indication）"><a href="#进度指示（Progress-indication）" class="headerlink" title="进度指示（Progress indication）"></a>进度指示（Progress indication）</h2><ul>
+<li><strong>ProgressIndicator</strong>：在执行长时间任务时，使用 ProgressIndicator 来显示进度，通过布尔标志来控制其显示和隐藏。</li>
+</ul>
+
+      
+    </div>
+
+    
+    
+    
+      <footer class="post-footer">
+        <div class="post-eof"></div>
+      </footer>
+  </article>
+  
+  
+  
+
+      
+  
+  
+  <article itemscope itemtype="http://schema.org/Article" class="post-block" lang="zh-CN">
+    <link itemprop="mainEntityOfPage" href="https://mjianqing.github.io/blog/2024/04/21/%E7%AC%AC%E4%B8%80%E7%AF%87%E6%96%87%E7%AB%A0%EF%BC%9A%E8%B5%B7%E7%82%B9/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="https://github.com/mjianqing.png">
+      <meta itemprop="name" content="见青">
+      <meta itemprop="description" content="沉舟侧畔千帆过,轻舟已过万重山">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="见青知春">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          
+            <a href="/blog/2024/04/21/%E7%AC%AC%E4%B8%80%E7%AF%87%E6%96%87%E7%AB%A0%EF%BC%9A%E8%B5%B7%E7%82%B9/" class="post-title-link" itemprop="url">第一篇文章：起点</a>
+        </h2>
+
+        <div class="post-meta">
+            <span class="post-meta-item">
+              <span class="post-meta-item-icon">
+                <i class="far fa-calendar"></i>
+              </span>
+              <span class="post-meta-item-text">发表于</span>
+
+              <time title="创建时间：2024-04-21 13:54:52" itemprop="dateCreated datePublished" datetime="2024-04-21T13:54:52+08:00">2024-04-21</time>
+            </span>
+
+          
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+
+      
+          <p>这是第一篇文章，希望之后还有第二篇。。。</p>
+<h3 id="窗外的山"><a href="#窗外的山" class="headerlink" title="窗外的山"></a>窗外的山</h3><p>喜欢房间外的山，一长排，看着离得很近，这对于生长在江汉平原的人来说算是稀奇，某人经常吐槽我像个土包子~，山在晴空万里的天气很清晰，在阴天又感觉是加上了透明度alpha，希望窗前的山长青，我也常见。哈哈，藏头诗一样的，不，应该是藏尾！我在紧张着，期待着。</p>
+<h3 id="季节"><a href="#季节" class="headerlink" title="季节"></a>季节</h3><p>彼时季节已是春天，很久没有一个在一个暖阳微风的天气里出门荡荡了，最近都在加班，可能是过年懒散惯了，加班锻炼了我的专注力，也给我带来了黑眼圈。五一快到了，希望有机会，春暖花开日，漫山遍野时。。。不只是漫山遍野，还有家里阳台的‘富贵竹’。</p>
+<h3 id="结尾"><a href="#结尾" class="headerlink" title="结尾"></a>结尾</h3><p>希望有第二篇</p>
+
+      
+    </div>
+
+    
+    
+    
+      <footer class="post-footer">
+        <div class="post-eof"></div>
+      </footer>
+  </article>
+  
+  
+  
+
+      
+  
+  
+  <article itemscope itemtype="http://schema.org/Article" class="post-block" lang="zh-CN">
+    <link itemprop="mainEntityOfPage" href="https://mjianqing.github.io/blog/2024/04/20/hello-world/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="https://github.com/mjianqing.png">
+      <meta itemprop="name" content="见青">
+      <meta itemprop="description" content="沉舟侧畔千帆过,轻舟已过万重山">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="见青知春">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          
+            <a href="/blog/2024/04/20/hello-world/" class="post-title-link" itemprop="url">Hello World</a>
+        </h2>
+
+        <div class="post-meta">
+            <span class="post-meta-item">
+              <span class="post-meta-item-icon">
+                <i class="far fa-calendar"></i>
+              </span>
+              <span class="post-meta-item-text">发表于</span>
+
+              <time title="创建时间：2024-04-20 10:00:00" itemprop="dateCreated datePublished" datetime="2024-04-20T10:00:00+08:00">2024-04-20</time>
+            </span>
+
+          
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+
+      
+          <p>Welcome to <a target="_blank" rel="noopener" href="https://hexo.io/">Hexo</a>! This is your very first post. Check <a target="_blank" rel="noopener" href="https://hexo.io/docs/">documentation</a> for more info. If you get any problems when using Hexo, you can find the answer in <a target="_blank" rel="noopener" href="https://hexo.io/docs/troubleshooting.html">troubleshooting</a> or you can ask me on <a target="_blank" rel="noopener" href="https://github.com/hexojs/hexo/issues">GitHub</a>.</p>
+<h2 id="Quick-Start"><a href="#Quick-Start" class="headerlink" title="Quick Start"></a>Quick Start</h2><h3 id="Create-a-new-post"><a href="#Create-a-new-post" class="headerlink" title="Create a new post"></a>Create a new post</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo new <span class="string">&quot;My New Post&quot;</span></span><br></pre></td></tr></table></figure>
+
+<p>More info: <a target="_blank" rel="noopener" href="https://hexo.io/docs/writing.html">Writing</a></p>
+<h3 id="Run-server"><a href="#Run-server" class="headerlink" title="Run server"></a>Run server</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo server</span><br></pre></td></tr></table></figure>
+
+<p>More info: <a target="_blank" rel="noopener" href="https://hexo.io/docs/server.html">Server</a></p>
+<h3 id="Generate-static-files"><a href="#Generate-static-files" class="headerlink" title="Generate static files"></a>Generate static files</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo generate</span><br></pre></td></tr></table></figure>
+
+<p>More info: <a target="_blank" rel="noopener" href="https://hexo.io/docs/generating.html">Generating</a></p>
+<h3 id="Deploy-to-remote-sites"><a href="#Deploy-to-remote-sites" class="headerlink" title="Deploy to remote sites"></a>Deploy to remote sites</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo deploy</span><br></pre></td></tr></table></figure>
+
+<p>More info: <a target="_blank" rel="noopener" href="https://hexo.io/docs/one-command-deployment.html">Deployment</a></p>
+
+      
+    </div>
+
+    
+    
+    
+      <footer class="post-footer">
+        <div class="post-eof"></div>
+      </footer>
+  </article>
+  
+  
+  
+
+
+  
+
+
+
+          </div>
+          
+
+<script>
+  window.addEventListener('tabs:register', () => {
+    let { activeClass } = CONFIG.comments;
+    if (CONFIG.comments.storage) {
+      activeClass = localStorage.getItem('comments_active') || activeClass;
+    }
+    if (activeClass) {
+      let activeTab = document.querySelector(`a[href="#comment-${activeClass}"]`);
+      if (activeTab) {
+        activeTab.click();
+      }
+    }
+  });
+  if (CONFIG.comments.storage) {
+    window.addEventListener('tabs:click', event => {
+      if (!event.target.matches('.tabs-comment .tab-content .tab-pane')) return;
+      let commentClass = event.target.classList[1];
+      localStorage.setItem('comments_active', commentClass);
+    });
+  }
+</script>
+
+        </div>
+          
+  
+  <div class="toggle sidebar-toggle">
+    <span class="toggle-line toggle-line-first"></span>
+    <span class="toggle-line toggle-line-middle"></span>
+    <span class="toggle-line toggle-line-last"></span>
+  </div>
+
+  <aside class="sidebar">
+    <div class="sidebar-inner">
+
+      <ul class="sidebar-nav motion-element">
+        <li class="sidebar-nav-toc">
+          文章目录
+        </li>
+        <li class="sidebar-nav-overview">
+          站点概览
+        </li>
+      </ul>
+
+      <!--noindex-->
+      <div class="post-toc-wrap sidebar-panel">
+      </div>
+      <!--/noindex-->
+
+      <div class="site-overview-wrap sidebar-panel">
+        <div class="site-author motion-element" itemprop="author" itemscope itemtype="http://schema.org/Person">
+    <img class="site-author-image" itemprop="image" alt="见青"
+      src="https://github.com/mjianqing.png">
+  <p class="site-author-name" itemprop="name">见青</p>
+  <div class="site-description" itemprop="description">沉舟侧畔千帆过,轻舟已过万重山</div>
+</div>
+<div class="site-state-wrap motion-element">
+  <nav class="site-state">
+      <div class="site-state-item site-state-posts">
+          <a href="/blog/archives/">
+        
+          <span class="site-state-item-count">8</span>
+          <span class="site-state-item-name">日志</span>
+        </a>
+      </div>
+      <div class="site-state-item site-state-categories">
+            <a href="/blog/categories/">
+          
+        <span class="site-state-item-count">4</span>
+        <span class="site-state-item-name">分类</span></a>
+      </div>
+      <div class="site-state-item site-state-tags">
+            <a href="/blog/tags/">
+          
+        <span class="site-state-item-count">13</span>
+        <span class="site-state-item-name">标签</span></a>
+      </div>
+  </nav>
+</div>
+  <div class="links-of-author motion-element">
+      <span class="links-of-author-item">
+        <a href="https://github.com/mjianqing" title="GitHub → https:&#x2F;&#x2F;github.com&#x2F;mjianqing" rel="noopener" target="_blank"><i class="fab fa-github fa-fw"></i>GitHub</a>
+      </span>
+      <span class="links-of-author-item">
+        <a href="/blog/atom.xml" title="RSS → &#x2F;atom.xml"><i class="fa fa-rss fa-fw"></i>RSS</a>
+      </span>
+  </div>
+
+
+
+      </div>
+
+    </div>
+  </aside>
+  <div id="sidebar-dimmer"></div>
+
+
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        
+
+        
+
+<div class="copyright">
+  
+  &copy; 2024 – 
+  <span itemprop="copyrightYear">2026</span>
+  <span class="with-love">
+    <i class="fa fa-heart"></i>
+  </span>
+  <span class="author" itemprop="copyrightHolder">见青</span>
+</div>
+  <div class="powered-by">由 <a href="https://hexo.io/" class="theme-link" rel="noopener" target="_blank">Hexo</a> & <a href="https://muse.theme-next.org/" class="theme-link" rel="noopener" target="_blank">NexT.Muse</a> 强力驱动
+  </div>
+
+        
+
+
+
+
+
+
+
+
+      </div>
+    </footer>
+  </div>
+
+  
+  <script src="/blog/lib/anime.min.js"></script>
+  <script src="/blog/lib/velocity/velocity.min.js"></script>
+  <script src="/blog/lib/velocity/velocity.ui.min.js"></script>
+
+<script src="/blog/js/utils.js"></script>
+
+<script src="/blog/js/motion.js"></script>
+
+
+<script src="/blog/js/schemes/muse.js"></script>
+
+
+<script src="/blog/js/next-boot.js"></script>
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+  
+
+</body>
+</html>

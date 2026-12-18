@@ -1,19 +1,24 @@
-# 见青知春 · 个人博客
+# 见青 · 个人主页与博客
 
 > 春暖花开日，漫山遍野时。
 
-**在线访问：[https://mjianqing.github.io](https://mjianqing.github.io)**
+[见青](https://github.com/mjianqing) 的个人站点，托管在 GitHub Pages：
 
-这里是 [见青](https://github.com/mjianqing) 的个人技术博客，记录 iOS、Flutter、Android 与跨端开发中的踩坑、学习笔记和工程实践。
+- **个人主页：[https://mjianqing.github.io/](https://mjianqing.github.io/)** — 个人介绍与精选项目
+- **技术博客：[https://mjianqing.github.io/blog/](https://mjianqing.github.io/blog/)** — Hexo + NexT 生成的静态博客
 
-本站基于 [Hexo](https://hexo.io/) 与 [NexT](https://theme-next.js.org/) 主题生成，当前仓库存放构建后的静态站点，并通过 GitHub Pages 自动发布。
+## 目录结构
 
-## 内容板块
+```text
+.
+├── index.html          # 个人主页
+├── assets/             # 主页静态资源
+├── blog/               # Hexo 构建产物（由 jqblog 仓库同步）
+├── 2024/ 2025/ ...     # 旧博客地址的跳转页
+└── .nojekyll           # 关闭 GitHub Pages 的 Jekyll 处理
+```
 
-- **文章**：按时间归档在 [archives](https://mjianqing.github.io/archives/)
-- **分类**：iOS / Flutter / AI / uniapp
-- **关于**：[关于我](https://mjianqing.github.io/about/)
-- **标签**：[全部标签](https://mjianqing.github.io/tags/)
+根目录下除 `index.html` 外的旧博客页面均为跳转页，会将旧链接带到 `/blog/` 下对应的新地址。
 
 ## 本地预览
 
@@ -21,13 +26,20 @@
 
 ```bash
 python3 -m http.server 8000
-# 打开 http://localhost:8000
+# 个人主页：http://localhost:8000/
+# 博客：    http://localhost:8000/blog/
 ```
 
 ## 更新方式
 
-博客源码单独维护在 Hexo 仓库 `mjianqing/jqblog` 中，修改文章或主题后重新生成，并将 `public/` 的构建产物同步到本仓库的 `master` 分支。GitHub Pages 会自动完成部署。
+博客源码单独维护在 Hexo 仓库 [mjianqing/jqblog](https://github.com/mjianqing/jqblog)。在源码仓库执行：
+
+```bash
+npm run publish-site
+```
+
+会将构建产物同步到本仓库的 `blog/` 目录，检查后提交并推送 `master` 分支即可，GitHub Pages 会自动部署。个人主页直接修改根目录的 `index.html`。
 
 ## 许可
 
-文章内容版权归作者所有，转载请注明出处。
+主页与文章内容版权归作者所有，转载请注明出处。
